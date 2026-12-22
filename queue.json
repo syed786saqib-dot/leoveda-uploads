@@ -1,0 +1,56 @@
+{
+ "base_raw": "https://raw.githubusercontent.com/syed786saqib-dot/leoveda-uploads/main/",
+ "youtube_channel": "UC3QswnK9_Eu8ad661ikKa6A",
+ "instagram_account_id": "17841445273070428",
+ "queue": [
+  {
+   "day": 63,
+   "folder": "queue/day63",
+   "kind": "long",
+   "status": "pending",
+   "note": "YouTube already public (TcCG95XYHqA); Instagram only"
+  },
+  {
+   "day": 56,
+   "folder": "queue/day56",
+   "kind": "short",
+   "status": "pending"
+  },
+  {
+   "day": 57,
+   "folder": "queue/day57",
+   "kind": "short",
+   "status": "pending"
+  },
+  {
+   "day": 58,
+   "folder": "queue/day58",
+   "kind": "short",
+   "status": "pending"
+  },
+  {
+   "day": 59,
+   "folder": "queue/day59",
+   "kind": "long",
+   "status": "pending"
+  },
+  {
+   "day": 60,
+   "folder": "queue/day60",
+   "kind": "short",
+   "status": "pending"
+  },
+  {
+   "day": 61,
+   "folder": "queue/day61",
+   "kind": "short",
+   "status": "pending"
+  },
+  {
+   "day": 62,
+   "folder": "queue/day62",
+   "kind": "short",
+   "status": "pending"
+  }
+ ]
+}
