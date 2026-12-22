@@ -7,50 +7,92 @@
    "day": 63,
    "folder": "queue/day63",
    "kind": "long",
-   "status": "pending",
-   "note": "YouTube already public (TcCG95XYHqA); Instagram only"
+   "status": "ig_processing",
+   "note": "YouTube already public (TcCG95XYHqA); Instagram only",
+   "platforms": [
+    "instagram"
+   ],
+   "done": {
+    "youtube": "TcCG95XYHqA"
+   },
+   "ig_container": "18140438192509103"
   },
   {
    "day": 56,
    "folder": "queue/day56",
    "kind": "short",
-   "status": "pending"
+   "status": "done",
+   "platforms": [
+    "youtube"
+   ],
+   "done": {
+    "youtube": "eZR_Xq9__Y0"
+   },
+   "media_removed": true
   },
   {
    "day": 57,
    "folder": "queue/day57",
    "kind": "short",
-   "status": "pending"
+   "status": "pending",
+   "platforms": [
+    "youtube"
+   ],
+   "done": {}
   },
   {
    "day": 58,
    "folder": "queue/day58",
    "kind": "short",
-   "status": "pending"
+   "status": "pending",
+   "platforms": [
+    "youtube"
+   ],
+   "done": {}
   },
   {
    "day": 59,
    "folder": "queue/day59",
    "kind": "long",
-   "status": "pending"
+   "status": "pending",
+   "platforms": [
+    "youtube",
+    "instagram"
+   ],
+   "done": {}
   },
   {
    "day": 60,
    "folder": "queue/day60",
    "kind": "short",
-   "status": "pending"
+   "status": "pending",
+   "platforms": [
+    "youtube",
+    "instagram"
+   ],
+   "done": {}
   },
   {
    "day": 61,
    "folder": "queue/day61",
    "kind": "short",
-   "status": "pending"
+   "status": "pending",
+   "platforms": [
+    "youtube",
+    "instagram"
+   ],
+   "done": {}
   },
   {
    "day": 62,
    "folder": "queue/day62",
    "kind": "short",
-   "status": "pending"
+   "status": "pending",
+   "platforms": [
+    "youtube",
+    "instagram"
+   ],
+   "done": {}
   }
  ]
 }
