@@ -20,5 +20,9 @@ This repo holds media for Leoveda's YouTube and Instagram. Files here are public
    - GET `<container>?fields=status_code` until `FINISHED` (can take several minutes)
    - POST `https://graph.facebook.com/v19.0/17841445273070428/media_publish` JSON `{"creation_id":<container>}`
    - Before creating a container, check `/17841445273070428/media` that the reel isn't already posted.
-5. Record ids in `done`, set `status` to `done`, delete the item's media folder, commit and push to `main`.
+5. Record ids in `done`, set `posted_on` (IST date) and `status` to `done`, delete the item's media folder, commit and push to `main`.
 6. When the queue is empty, report it and wait for new videos (do not invent content without the owner).
+
+## Rules
+- One queue item per day. If an item already has `posted_on` equal to today's IST date, post nothing.
+- Days 56–58 were already posted to Instagram manually on 2026-12-15, so they go to YouTube only.

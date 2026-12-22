@@ -7,15 +7,17 @@
    "day": 63,
    "folder": "queue/day63",
    "kind": "long",
-   "status": "ig_processing",
+   "status": "done",
    "note": "YouTube already public (TcCG95XYHqA); Instagram only",
    "platforms": [
     "instagram"
    ],
    "done": {
-    "youtube": "TcCG95XYHqA"
+    "youtube": "TcCG95XYHqA",
+    "instagram": "https://www.instagram.com/reel/DhPpa9xh33u/"
    },
-   "ig_container": "18140438192509103"
+   "media_removed": true,
+   "posted_on": "2026-12-22"
   },
   {
    "day": 56,
@@ -28,7 +30,8 @@
    "done": {
     "youtube": "eZR_Xq9__Y0"
    },
-   "media_removed": true
+   "media_removed": true,
+   "posted_on": "2026-12-22"
   },
   {
    "day": 57,
