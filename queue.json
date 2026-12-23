@@ -37,11 +37,15 @@
    "day": 57,
    "folder": "queue/day57",
    "kind": "short",
-   "status": "pending",
+   "status": "done",
    "platforms": [
     "youtube"
    ],
-   "done": {}
+   "done": {
+    "youtube": "NB8QODmvzBs"
+   },
+   "posted_on": "2026-12-23",
+   "media_removed": true
   },
   {
    "day": 58,
