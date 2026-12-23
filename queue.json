@@ -61,11 +61,15 @@
    "day": 59,
    "folder": "queue/day59",
    "kind": "long",
-   "status": "pending",
+   "status": "done",
    "platforms": [
     "youtube"
    ],
-   "done": {}
+   "done": {
+    "youtube": "lb-BpTiCYUU"
+   },
+   "posted_on": "2026-12-23",
+   "media_removed": true
   },
   {
    "day": 60,

@@ -24,6 +24,6 @@ This repo holds media for Leoveda's YouTube and Instagram. Files here are public
 6. When the queue is empty, report it and wait for new videos (do not invent content without the owner).
 
 ## Rules
-- One queue item per day. If an item already has `posted_on` equal to today's IST date, post nothing.
+- Two tracks per day: ONE short and ONE long. Take the first not-done item of each kind. Skip a kind if an item of that kind already has `posted_on` equal to today's IST date.
 - Days 56–58 were already posted to Instagram manually on 2026-12-15, so they go to YouTube only.
 - Long videos go to YouTube ONLY. Never post a long video to Instagram. Shorts go to YouTube Shorts + Instagram Reels.
