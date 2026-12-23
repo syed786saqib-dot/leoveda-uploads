@@ -103,6 +103,15 @@
     "instagram"
    ],
    "done": {}
+  },
+  {
+   "day": 64,
+   "folder": "queue/day64",
+   "kind": "long",
+   "status": "pending",
+   "platforms": [
+    "youtube"
+   ]
   }
  ]
 }
