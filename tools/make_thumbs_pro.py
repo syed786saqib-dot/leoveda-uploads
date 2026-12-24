@@ -50,6 +50,8 @@ T = {
          {"title": "NEEND KYUN\n*NAHI AATI?*", "beat": {"vis": "o3d", "m": "clock", "fx": "night", "time": "02:00"}, "theme": "dark", "badge": "8 ASLI WAJAH", "big": "8"}),
     64: ("Day_64_YT_Long_Fatigue_3D", "Leoveda_YT_Fatigue_Thumbnail.jpg", True,
          {"title": "HAMESHA\n*THAKAAN?*", "beat": {"vis": "o3d", "m": "battery", "from": 0.12, "to": 0.12, "label": "ENERGY LOW"}, "theme": "dark", "badge": "8 ASLI WAJAH", "big": "8"}),
+    65: ("Day_65_YT_Long_Acidity_3D", "Leoveda_YT_Acidity_Thumbnail.jpg", True,
+         {"title": "ACIDITY?\n*YE GALTI*\nMAT KARO", "beat": {"vis": "o3d", "m": "stomach", "fx": "reflux,warn"}, "theme": "dark", "badge": "8 GALTIYAN", "big": "8"}),
 }
 
 for d in map(int, sys.argv[1:]):
