@@ -51,11 +51,15 @@
    "day": 58,
    "folder": "queue/day58",
    "kind": "short",
-   "status": "pending",
+   "status": "done",
    "platforms": [
     "youtube"
    ],
-   "done": {}
+   "done": {
+    "youtube": "TeP0maC-8ds"
+   },
+   "posted_on": "2026-12-24",
+   "media_removed": true
   },
   {
    "day": 59,
@@ -108,10 +112,15 @@
    "day": 64,
    "folder": "queue/day64",
    "kind": "long",
-   "status": "pending",
+   "status": "done",
    "platforms": [
     "youtube"
-   ]
+   ],
+   "posted_on": "2026-12-24",
+   "media_removed": true,
+   "done": {
+    "youtube": "G3FRDtmXVl8"
+   }
   },
   {
    "day": 65,
