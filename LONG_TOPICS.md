@@ -5,7 +5,7 @@ disclaimers, no sexual-enhancement or performance claims, supplements only "doct
 Template: /home/user/build_yt_fatigue_3d.py (copy it, keep helpers B/O/BAT/CH; ~95 beats, ~1330-1370 words).
 
 - [x] Day 64: Hamesha Thakaan Kyun Rehti Hai? 8 Asli Wajah
-- [ ] Acidity aur Gas: 8 Galtiyan Jo Roz Karte Ho
+- [x] Day 65: Acidity aur Gas: 8 Galtiyan Jo Roz Karte Ho
 - [ ] Mardon Mein Baal Jhadna: 8 Asli Wajah
 - [ ] Testosterone Naturally Kaise Badhe: Science + Ayurveda (lifestyle only, no product claims)
 - [ ] Sugar/Diabetes Ke 8 Shuruaati Signs

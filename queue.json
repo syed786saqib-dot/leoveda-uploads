@@ -112,6 +112,15 @@
    "platforms": [
     "youtube"
    ]
+  },
+  {
+   "day": 65,
+   "folder": "queue/day65",
+   "kind": "long",
+   "status": "pending",
+   "platforms": [
+    "youtube"
+   ]
   }
  ]
 }
