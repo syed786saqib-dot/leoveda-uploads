@@ -6,7 +6,7 @@ Template: /home/user/build_yt_fatigue_3d.py (copy it, keep helpers B/O/BAT/CH; ~
 
 - [x] Day 64: Hamesha Thakaan Kyun Rehti Hai? 8 Asli Wajah
 - [x] Day 65: Acidity aur Gas: 8 Galtiyan Jo Roz Karte Ho
-- [ ] Mardon Mein Baal Jhadna: 8 Asli Wajah
+- [x] Day 66: Mardon Mein Baal Jhadna: 8 Asli Wajah
 - [ ] Testosterone Naturally Kaise Badhe: Science + Ayurveda (lifestyle only, no product claims)
 - [ ] Sugar/Diabetes Ke 8 Shuruaati Signs
 - [ ] Kabz (Constipation): 8 Wajah Aur Aasaan Ilaaj

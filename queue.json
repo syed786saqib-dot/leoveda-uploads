@@ -130,6 +130,15 @@
    "platforms": [
     "youtube"
    ]
+  },
+  {
+   "day": 66,
+   "folder": "queue/day66",
+   "kind": "long",
+   "status": "pending",
+   "platforms": [
+    "youtube"
+   ]
   }
  ]
 }
