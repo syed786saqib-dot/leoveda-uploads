@@ -171,6 +171,19 @@
    "posted_on": null,
    "done": {},
    "media_removed": false
+  },
+  {
+   "day": 67,
+   "folder": "queue/day67",
+   "kind": "short",
+   "status": "pending",
+   "platforms": [
+    "youtube",
+    "instagram"
+   ],
+   "posted_on": null,
+   "done": {},
+   "media_removed": false
   }
  ]
 }
