@@ -1,0 +1,148 @@
+{
+"id": "day67_bhige_badaam",
+"day": 67,
+"format": "short",
+"beats": [
+{
+"show": "Raat bhar bhigoye *badaam*: jaadu ya myth?",
+"tts": "रात भर भिगोए बादाम, सच में जादू करते हैं? या बस एक पुरानी कहानी?",
+"m": "herb",
+"p": {
+"herb": "seeds",
+"color": "#b5794a"
+},
+"tag": "SACH YA MYTH?"
+},
+{
+"show": "Badaam mein: Vitamin E, magnesium, *achchha fat*, fiber",
+"tts": "बादाम में विटामिन ई, मैग्नीशियम, अच्छा फैट और फाइबर होता है।",
+"m": "herb",
+"p": {
+"herb": "seeds",
+"color": "#b5794a"
+},
+"fx": "good"
+},
+{
+"show": "Bhigone se: badaam *naram*, chhilka aasaani se utarta hai",
+"tts": "भिगोने से बादाम नरम हो जाता है, और छिलका आसानी से उतरता है।",
+"m": "glass",
+"tag": "BHIGONE SE"
+},
+{
+"show": "*Phytic acid* thoda kam ho sakta hai",
+"tts": "फाइटिक एसिड थोड़ा कम हो सकता है, जो मिनरल्स सोखने में रुकावट डालता है।",
+"m": "cells",
+"p": {
+"color": "#c99a5b",
+"count": 18
+}
+},
+{
+"show": "Chabaana aur pachaana *aasaan*",
+"tts": "नरम बादाम चबाना और पचाना आसान है।",
+"m": "stomach",
+"fx": "good"
+},
+{
+"show": "Lekin yahan ek *myth* bhi hai",
+"tts": "लेकिन यहाँ एक मिथ भी है।",
+"m": "herb",
+"p": {
+"herb": "seeds",
+"color": "#b5794a"
+},
+"fx": "warn",
+"tag": "MYTH"
+},
+{
+"show": "Bhige vs sookhe: poshan mein *bahut bada farak nahi*",
+"tts": "रिसर्च में भीगे और सूखे बादाम के पोषण में बड़ा फर्क नहीं मिला।",
+"m": "herb",
+"p": {
+"herb": "seeds",
+"color": "#c48a55"
+}
+},
+{
+"show": "Dimaag *raaton raat* tez nahi hota",
+"tts": "और बादाम से दिमाग रातों रात तेज़ नहीं होता। ये पोषण है, जादू नहीं।",
+"m": "brain",
+"fx": "x"
+},
+{
+"show": "Asli fayda: *dil* aur cholesterol",
+"tts": "असली फायदा? रोज़ थोड़े बादाम खराब कोलेस्ट्रॉल कम करने में मदद कर सकते हैं।",
+"m": "heart",
+"fx": "good",
+"tag": "ASLI FAYDA"
+},
+{
+"show": "Pet der tak bhara, *craving* kam",
+"tts": "फाइबर और प्रोटीन से पेट देर तक भरा रहता है।",
+"m": "scale",
+"fx": "good"
+},
+{
+"type": "stat",
+"value": 8,
+"suf": "",
+"show": "Roz *5 se 8* badaam kaafi",
+"tts": "रोज़ पाँच से आठ बादाम काफी हैं।",
+"m": "herb",
+"p": {
+"herb": "seeds",
+"color": "#b5794a"
+},
+"tag": "KITNE?"
+},
+{
+"type": "list",
+"show": "Leoveda *Tarika*",
+"items": [
+"Raat ko 5-8 badaam *bhigo do*",
+"Subah chhilka utaaro, *chaba ke* khao",
+"Namak/cheeni wale *nahi*"
+],
+"tts": "तरीका: रात को भिगोओ, सुबह छिलका उतारो, चबा कर नाश्ते के साथ खाओ। नमक या चीनी वाले नहीं।",
+"m": "glass"
+},
+{
+"show": "Ayurveda: bhige, chhile badaam *pachne mein halke*",
+"tts": "आयुर्वेद में भीगे, छिले बादाम पचने में हल्के माने गए हैं।",
+"m": "herb",
+"p": {
+"herb": "leaf"
+},
+"tag": "AYURVEDA"
+},
+{
+"show": "Nut allergy ya *kidney stone*? Pehle doctor se poocho",
+"tts": "नट एलर्जी या किडनी स्टोन है, तो पहले डॉक्टर से पूछो।",
+"m": "kidney",
+"fx": "warn",
+"tag": "DHYAAN DO"
+},
+{
+"type": "comments",
+"show": "Tum badaam *bhigo ke* khaate ho ya sookhe?",
+"lines": [
+"Main roz bhigo ke khaata hoon",
+"Sookhe hi achchhe lagte hain",
+"Aaj se shuru!"
+],
+"tts": "तुम बादाम भिगो के खाते हो या सूखे? कमेंट करो।",
+"m": "herb",
+"p": {
+"herb": "seeds",
+"color": "#b5794a"
+}
+},
+{
+"type": "follow",
+"show": "Aisi aur *science wali* health tips",
+"tts": "ऐसी और हेल्थ टिप्स के लिए लियोवेदा को फॉलो करो।"
+}
+],
+"rate": "+12%"
+}

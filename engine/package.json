@@ -1,0 +1,2 @@
+{ "name": "leoveda-engine", "private": true, "type": "module",
+  "dependencies": { "hyperframes": "0.9.7", "gsap": "^3.12.5", "three": "^0.170.0" } }

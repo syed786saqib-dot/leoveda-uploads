@@ -1,0 +1,701 @@
+{
+"id": "day68_testosterone",
+"day": 68,
+"format": "long",
+"disclaimer": "Sirf jaankaari ke liye. Koi dawai, supplement ya hormone doctor ki salah se hi lein.",
+"beats": [
+{
+"show": "30 ke baad *energy* kam, pet bada, mood down?",
+"tts": "तीस के बाद एनर्जी कम लगती है, पेट बढ़ रहा है, और मूड बार बार डाउन रहता है?",
+"m": "bust",
+"tag": "TESTOSTERONE",
+"p": {
+"organ": "brain"
+}
+},
+{
+"show": "Ek wajah ho sakti hai: *testosterone* ka girna",
+"tts": "इसकी एक वजह हो सकती है: टेस्टोस्टेरोन का धीरे धीरे गिरना।",
+"m": "hormone",
+"fx": "warn"
+},
+{
+"show": "Testosterone: mardon ka *main hormone*",
+"tts": "टेस्टोस्टेरोन मर्दों का मुख्य हार्मोन है। ये मसल्स, हड्डियों, खून बनने, एनर्जी और मूड में मदद करता है।",
+"m": "hormone"
+},
+{
+"show": "Banta kahan hai? Signal *dimaag* se aata hai",
+"tts": "ये बनता कैसे है? सिग्नल दिमाग से आता है। दिमाग का एक हिस्सा शरीर को बताता है कि कितना हार्मोन बनाना है।",
+"m": "brain"
+},
+{
+"type": "stat",
+"value": 1,
+"suf": "%",
+"show": "30-40 ke baad har saal lagbhag *1%* kam",
+"tts": "तीस चालीस की उम्र के बाद ये हर साल लगभग एक प्रतिशत तक कम हो सकता है। ये नॉर्मल है।",
+"m": "clock"
+},
+{
+"show": "Par aaj kal *kam umar* mein bhi gir raha hai",
+"tts": "लेकिन आजकल कई जवान लड़कों में भी ये कम मिल रहा है। और इसकी बड़ी वजह है हमारी रोज़ की आदतें।",
+"m": "battery",
+"fx": "warn",
+"p": {
+"from": 0.9,
+"to": 0.35
+}
+},
+{
+"show": "Aaj: *8 asli wajah* + science + plan",
+"tts": "आज इस वीडियो में देखेंगे आठ असली वजहें, हर वजह के पीछे का साइंस, और एक आसान प्लान।",
+"m": "hormone",
+"fx": "good"
+},
+{
+"show": "Koi *jaadu ki goli* nahi, sirf aadatein",
+"tts": "ध्यान रहे, यहाँ कोई जादू की गोली या प्रोडक्ट नहीं है। सिर्फ लाइफस्टाइल, जो साइंस से साबित है। चलो शुरू करते हैं।",
+"m": "pill",
+"fx": "x"
+},
+{
+"type": "chapter",
+"n": 1,
+"of": 8,
+"label": "WAJAH",
+"title": "Kam *neend*",
+"tts": "वजह नंबर एक: कम नींद।"
+},
+{
+"show": "Testosterone ka bada hissa *neend mein* banta hai",
+"tts": "टेस्टोस्टेरोन का बड़ा हिस्सा रात को गहरी नींद में बनता है। सुबह इसका लेवल सबसे ज़्यादा होता है।",
+"m": "bed",
+"fx": "night"
+},
+{
+"type": "stat",
+"value": 5,
+"suf": " ghante",
+"show": "Research: 1 hafta sirf *5 ghante* neend",
+"tts": "एक रिसर्च में जवान मर्दों को एक हफ्ते तक सिर्फ पाँच घंटे सोने दिया गया।",
+"m": "clock"
+},
+{
+"type": "stat",
+"value": 15,
+"suf": "%",
+"show": "Din ka testosterone *10-15%* tak gira",
+"tts": "नतीजा? उनका दिन का टेस्टोस्टेरोन दस से पंद्रह प्रतिशत तक गिर गया। ये लगभग दस साल बूढ़े होने जितना असर है।",
+"m": "battery",
+"p": {
+"from": 0.85,
+"to": 0.6
+}
+},
+{
+"show": "Raat bhar *phone*, late night scrolling",
+"tts": "और आजकल सबसे बड़ा नींद चोर है, रात भर फोन चलाना।",
+"m": "phone",
+"fx": "warn",
+"p": {
+"night": true
+}
+},
+{
+"show": "Neeli roshni → *melatonin* late",
+"tts": "फोन की नीली रोशनी नींद वाले हार्मोन मेलाटोनिन को देर से बनने देती है। तो नींद देर से और कच्ची आती है।",
+"m": "brain",
+"fx": "night"
+},
+{
+"show": "Kam neend = zyada *cortisol*, zyada bhookh",
+"tts": "कम नींद से स्ट्रेस हार्मोन कोर्टिसोल बढ़ता है, और भूख वाले हार्मोन भी बिगड़ते हैं।",
+"m": "hormone",
+"fx": "warn",
+"p": {
+"color": "#ff6b6b"
+}
+},
+{
+"show": "Fix: roz *7-8 ghante*, fix time",
+"tts": "फिक्स: रोज़ सात से आठ घंटे की नींद, और सोने उठने का एक तय समय।",
+"m": "bed",
+"fx": "good"
+},
+{
+"show": "Sone se *1 ghanta pehle* phone door",
+"tts": "सोने से एक घंटा पहले फोन दूर रखो। कमरा अंधेरा और ठंडा रखो।",
+"m": "phone",
+"fx": "x"
+},
+{
+"show": "Neend: sabse *free* testosterone booster",
+"tts": "सच कहें तो अच्छी नींद सबसे सस्ता और सबसे असरदार तरीका है।",
+"m": "bed",
+"fx": "check"
+},
+{
+"type": "chapter",
+"n": 2,
+"of": 8,
+"label": "WAJAH",
+"title": "Pet ki *charbi*",
+"tts": "वजह नंबर दो: पेट की चर्बी।"
+},
+{
+"show": "Pet ki charbi sirf *fat* nahi, ek factory hai",
+"tts": "पेट की चर्बी सिर्फ जमा हुआ फैट नहीं है। ये एक तरह की फैक्ट्री की तरह काम करती है।",
+"m": "fat",
+"fx": "warn"
+},
+{
+"show": "Isme enzyme: *aromatase*",
+"tts": "इस चर्बी में एरोमाटेज़ नाम का एंज़ाइम होता है।",
+"m": "fat"
+},
+{
+"show": "Testosterone ko *estrogen* mein badal deta hai",
+"tts": "ये एंज़ाइम टेस्टोस्टेरोन को एस्ट्रोजन में बदल देता है। यानी मर्दाना हार्मोन कम, और दूसरा हार्मोन ज़्यादा।",
+"m": "hormone",
+"fx": "warn",
+"p": {
+"color": "#ff8fab"
+}
+},
+{
+"show": "Kam testosterone → aur *zyada charbi*",
+"tts": "और कम टेस्टोस्टेरोन से शरीर में और चर्बी जमा होती है। ये एक गोल चक्कर बन जाता है।",
+"m": "waist",
+"fx": "warn",
+"p": {
+"big": true
+}
+},
+{
+"show": "Kamar ka naap: *90 cm* se zyada? Dhyaan do",
+"tts": "भारतीय मर्दों में कमर का नाप नब्बे सेंटीमीटर से ज़्यादा हो, तो ध्यान देने की ज़रूरत है।",
+"m": "waist",
+"p": {
+"big": true
+}
+},
+{
+"show": "Achchhi khabar: wazan ghata, *testosterone badha*",
+"tts": "अच्छी खबर ये है कि रिसर्च में वज़न कम करने वाले मर्दों का टेस्टोस्टेरोन बढ़ा हुआ मिला।",
+"m": "scale",
+"fx": "good"
+},
+{
+"show": "Crash diet nahi, *dheere dheere* 5-10% wazan",
+"tts": "लेकिन क्रैश डाइट नहीं। धीरे धीरे अपने वज़न का पाँच से दस प्रतिशत कम करना काफी फर्क ला सकता है।",
+"m": "scale"
+},
+{
+"show": "Fix: thali mein *protein + sabzi*",
+"tts": "फिक्स: थाली में आधी सब्ज़ी, एक हिस्सा प्रोटीन, और रोटी चावल थोड़ा कम।",
+"m": "plate",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 3,
+"of": 8,
+"label": "WAJAH",
+"title": "Exercise ki *kami*",
+"tts": "वजह नंबर तीन: एक्सरसाइज़ की कमी।"
+},
+{
+"show": "Din bhar *baithe* raho, muscles so jaati hain",
+"tts": "दिन भर कुर्सी पर बैठे रहो तो मसल्स को कोई काम नहीं मिलता।",
+"m": "muscle",
+"fx": "warn"
+},
+{
+"show": "Muscle ko kaam do, body *signal* samajhti hai",
+"tts": "जब तुम मसल्स पर ज़ोर डालते हो, तो शरीर को सिग्नल मिलता है कि मज़बूत बनना है।",
+"m": "muscle",
+"fx": "good"
+},
+{
+"show": "Sabse achchha: *weight training*",
+"tts": "रिसर्च में सबसे अच्छा असर वेट ट्रेनिंग, यानी वज़न उठाने वाली एक्सरसाइज़ का दिखा।",
+"m": "dumbbell",
+"fx": "good"
+},
+{
+"show": "Squat, push-up, *bade muscles* wali exercise",
+"tts": "स्क्वाट, पुश अप, डेडलिफ्ट जैसी एक्सरसाइज़ जो बड़े मसल्स को काम दें।",
+"m": "dumbbell"
+},
+{
+"show": "Ghar par bhi: *bina gym* ke",
+"tts": "जिम नहीं जा सकते? घर पर स्क्वाट, पुश अप और सीढ़ियाँ चढ़ना भी काम करता है।",
+"m": "muscle"
+},
+{
+"show": "Lekin *over-training* bhi nuksaan",
+"tts": "लेकिन बहुत ज़्यादा एक्सरसाइज़ और आराम न करना भी हार्मोन गिरा सकता है।",
+"m": "battery",
+"fx": "warn",
+"p": {
+"from": 0.7,
+"to": 0.3
+}
+},
+{
+"show": "Fix: hafte mein *3 din* strength + roz walk",
+"tts": "फिक्स: हफ्ते में तीन दिन स्ट्रेंथ ट्रेनिंग, और रोज़ तीस मिनट तेज़ चलना।",
+"m": "dumbbell",
+"fx": "check"
+},
+{
+"show": "Har set ke beech *aaram*, raat ko neend",
+"tts": "और याद रखो, मसल्स जिम में नहीं, आराम और नींद में बनते हैं।",
+"m": "bed",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 4,
+"of": 8,
+"label": "WAJAH",
+"title": "Lagaataar *stress*",
+"tts": "वजह नंबर चार: लगातार स्ट्रेस।"
+},
+{
+"show": "Kaam, EMI, tension: body *alarm mode* mein",
+"tts": "काम का प्रेशर, ईएमआई, घर की टेंशन। शरीर हर समय अलार्म मोड में रहता है।",
+"m": "brain",
+"fx": "warn"
+},
+{
+"show": "Stress hormone: *cortisol*",
+"tts": "इस हालत में स्ट्रेस हार्मोन कोर्टिसोल लगातार ऊपर रहता है।",
+"m": "hormone",
+"fx": "warn",
+"p": {
+"color": "#ff6b6b"
+}
+},
+{
+"show": "Cortisol upar → *testosterone neeche*",
+"tts": "कोर्टिसोल और टेस्टोस्टेरोन एक झूले की तरह हैं। एक ऊपर जाता है तो दूसरा नीचे आता है।",
+"m": "gauge",
+"fx": "warn",
+"p": {
+"to": 0.9
+}
+},
+{
+"show": "Body sochti hai: abhi *bachna* zaroori hai",
+"tts": "शरीर सोचता है कि अभी खतरा है, पहले बचना ज़रूरी है। इसलिए बाकी काम धीमे कर देता है।",
+"m": "bust",
+"p": {
+"organ": "brain"
+}
+},
+{
+"show": "Stress → kam neend → aur *zyada stress*",
+"tts": "और स्ट्रेस से नींद खराब होती है, जिससे और स्ट्रेस होता है।",
+"m": "clock",
+"fx": "warn"
+},
+{
+"show": "Fix: roz *10 minute* dheemi saans",
+"tts": "फिक्स: रोज़ दस मिनट धीमी साँस। चार सेकंड साँस लो, छह सेकंड छोड़ो।",
+"m": "lungs",
+"fx": "good"
+},
+{
+"show": "Dhoop mein walk, *dosto* se baat",
+"tts": "सुबह धूप में टहलना और दोस्तों परिवार से बात करना भी स्ट्रेस कम करता है।",
+"m": "sun",
+"fx": "good"
+},
+{
+"show": "Ayurveda: *ashwagandha* par research",
+"tts": "आयुर्वेद में अश्वगंधा को स्ट्रेस के लिए जाना जाता है, और इस पर कुछ रिसर्च भी हुई है।",
+"m": "herb",
+"tag": "AYURVEDA",
+"p": {
+"herb": "roots"
+}
+},
+{
+"show": "Lekin koi bhi jadi-booti *doctor ki salah* se",
+"tts": "लेकिन कोई भी जड़ी बूटी खुद से नहीं, डॉक्टर की सलाह से ही लें। खास कर अगर थायराइड या कोई दवाई चल रही हो।",
+"m": "pill",
+"fx": "warn"
+},
+{
+"type": "chapter",
+"n": 5,
+"of": 8,
+"label": "WAJAH",
+"title": "Cheeni aur *packet food*",
+"tts": "वजह नंबर पाँच: चीनी और पैकेट वाला खाना।"
+},
+{
+"show": "Mithai, cold drink, biscuit: *roz roz*",
+"tts": "मिठाई, कोल्ड ड्रिंक, बिस्किट, नमकीन। अगर ये रोज़ का हिस्सा है, तो सुनो।",
+"m": "sugar",
+"fx": "warn"
+},
+{
+"show": "Sugar spike → *insulin* ka rush",
+"tts": "ज़्यादा चीनी से खून में शुगर तेज़ी से बढ़ती है, और इंसुलिन बार बार ऊपर जाता है।",
+"m": "cells",
+"fx": "warn",
+"p": {
+"color": "#ffffff"
+}
+},
+{
+"show": "Dheere dheere: *insulin resistance*",
+"tts": "धीरे धीरे शरीर इंसुलिन पर ठीक से रिस्पॉन्ड नहीं करता। इसे इंसुलिन रेज़िस्टेंस कहते हैं।",
+"m": "cells",
+"fx": "warn"
+},
+{
+"show": "Diabetes wale mardon mein *low T* zyada",
+"tts": "रिसर्च में टाइप टू डायबिटीज़ वाले मर्दों में कम टेस्टोस्टेरोन ज़्यादा पाया गया।",
+"m": "drop",
+"fx": "warn",
+"p": {
+"color": "#ff5d73"
+}
+},
+{
+"show": "Packet food: *trans fat*, zyada namak",
+"tts": "पैकेट वाले खाने में ट्रांस फैट, ज़्यादा नमक और खाली कैलोरी होती है।",
+"m": "salt"
+},
+{
+"show": "Fix: *ghar ka khaana*, sabut anaaj",
+"tts": "फिक्स: ज़्यादातर घर का खाना। साबुत अनाज, दालें, सब्ज़ियाँ, फल।",
+"m": "plate",
+"fx": "good"
+},
+{
+"show": "Achchha fat: *badaam, akhrot*, desi ghee thoda",
+"tts": "अच्छे फैट भी ज़रूरी हैं: बादाम, अखरोट, बीज, और थोड़ा देसी घी। हार्मोन बनाने में फैट काम आता है।",
+"m": "herb",
+"fx": "good",
+"p": {
+"herb": "seeds",
+"color": "#b5794a"
+}
+},
+{
+"show": "Cold drink ki jagah: *chhaas, nimbu paani*",
+"tts": "कोल्ड ड्रिंक की जगह छाछ, नींबू पानी या नारियल पानी।",
+"m": "glass",
+"fx": "check",
+"p": {
+"color": "#f2f6e9"
+}
+},
+{
+"type": "chapter",
+"n": 6,
+"of": 8,
+"label": "WAJAH",
+"title": "Sharaab aur *cigarette*",
+"tts": "वजह नंबर छह: शराब और सिगरेट।"
+},
+{
+"show": "Weekend party: *har hafte*?",
+"tts": "हर वीकेंड पार्टी और हर पार्टी में शराब?",
+"m": "glass",
+"fx": "warn",
+"p": {
+"color": "#d9a441"
+}
+},
+{
+"show": "Alcohol: testosterone banane wale cells par *seedha asar*",
+"tts": "शराब टेस्टोस्टेरोन बनाने वाले सेल्स पर सीधा असर डालती है।",
+"m": "cells",
+"fx": "x",
+"p": {
+"color": "#d9a441"
+}
+},
+{
+"show": "Liver par bojh → hormone ka *balance bigde*",
+"tts": "और लिवर पर बोझ डालती है। लिवर ही हार्मोन्स का हिसाब किताब रखता है।",
+"m": "liver",
+"fx": "warn",
+"p": {
+"fat": true
+}
+},
+{
+"show": "Zyada peena → *neend kharab*",
+"tts": "शराब से नींद आती तो है, पर गहरी नींद टूट जाती है। और गहरी नींद में ही हार्मोन बनता है।",
+"m": "bed",
+"fx": "x"
+},
+{
+"show": "Cigarette: *khoon ki naso* ko nuksaan",
+"tts": "सिगरेट खून की नसों को नुकसान पहुँचाती है, और पूरे शरीर में खून का बहाव कम करती है।",
+"m": "heart",
+"fx": "warn"
+},
+{
+"show": "Fix: sharaab *band* ya bahut kam",
+"tts": "फिक्स: शराब बंद करो, या कम से कम बहुत कम।",
+"m": "glass",
+"fx": "x",
+"p": {
+"color": "#d9a441"
+}
+},
+{
+"show": "Cigarette chhodne mein *madad* lo",
+"tts": "सिगरेट छोड़ना मुश्किल है, तो डॉक्टर या क्विट लाइन की मदद लो। हर दिन बिना सिगरेट एक जीत है।",
+"m": "lungs",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 7,
+"of": 8,
+"label": "WAJAH",
+"title": "Vitamin D aur *zinc* ki kami",
+"tts": "वजह नंबर सात: विटामिन डी और ज़िंक की कमी।"
+},
+{
+"show": "India mein dhoop, phir bhi *Vitamin D kam*",
+"tts": "भारत में इतनी धूप है, फिर भी बहुत से लोगों में विटामिन डी कम मिलता है।",
+"m": "sun",
+"fx": "warn"
+},
+{
+"show": "Kyun? Din bhar *andar*, AC office",
+"tts": "क्यों? क्योंकि हम दिन भर घर या ऑफिस के अंदर रहते हैं।",
+"m": "clock"
+},
+{
+"show": "Vitamin D: ek *hormone* ki tarah kaam",
+"tts": "विटामिन डी शरीर में एक हार्मोन की तरह काम करता है। कमी हो तो थकान और कमज़ोरी लग सकती है।",
+"m": "hormone",
+"p": {
+"color": "#ffcf3f"
+}
+},
+{
+"show": "Zinc: testosterone banne mein *zaroori*",
+"tts": "ज़िंक भी टेस्टोस्टेरोन बनने में ज़रूरी मिनरल है।",
+"m": "cells",
+"p": {
+"color": "#9aa7b8"
+}
+},
+{
+"show": "Kami ho tabhi fayda, *zyada lena bekaar*",
+"tts": "लेकिन ध्यान दो: रिसर्च में फायदा तभी दिखा जब पहले से कमी थी। ज़्यादा लेने से एक्स्ट्रा फायदा नहीं होता।",
+"m": "pill",
+"fx": "warn"
+},
+{
+"show": "Fix: subah *15-20 minute* dhoop",
+"tts": "फिक्स: हफ्ते में कई दिन सुबह पंद्रह से बीस मिनट धूप में हाथ पैर खुले रखो।",
+"m": "sun",
+"fx": "good"
+},
+{
+"show": "Zinc: *daal, chana, kaddu ke beej*, ande",
+"tts": "ज़िंक के लिए: दालें, चना, कद्दू के बीज, दूध, दही और अंडे।",
+"m": "herb",
+"fx": "good",
+"p": {
+"herb": "seeds",
+"color": "#8fae5a"
+}
+},
+{
+"show": "Shak hai? *Blood test*, phir doctor",
+"tts": "कमी का शक है तो ब्लड टेस्ट कराओ। सप्लीमेंट सिर्फ डॉक्टर की सलाह से।",
+"m": "drop",
+"fx": "check",
+"p": {
+"color": "#ff5d73"
+}
+},
+{
+"type": "chapter",
+"n": 8,
+"of": 8,
+"label": "WAJAH",
+"title": "Chhupi bimari aur *nakli boosters*",
+"tts": "वजह नंबर आठ: छुपी बीमारी, दवाइयाँ, और नकली बूस्टर।"
+},
+{
+"show": "Thyroid, diabetes, *liver-kidney* ki bimari",
+"tts": "थायराइड, डायबिटीज़, लिवर या किडनी की बीमारी भी हार्मोन गिरा सकती है।",
+"m": "kidney",
+"fx": "warn"
+},
+{
+"show": "Kuch dawaiyan bhi *asar* daalti hain",
+"tts": "कुछ दवाइयाँ, जैसे लंबे समय तक स्टेरॉयड या तेज़ दर्द निवारक, भी असर डाल सकती हैं।",
+"m": "pill",
+"fx": "warn"
+},
+{
+"show": "Isliye: dawai *khud se band* mat karo",
+"tts": "लेकिन इसका मतलब ये नहीं कि दवाई खुद से बंद कर दो। पहले डॉक्टर से बात करो।",
+"m": "pill",
+"fx": "x"
+},
+{
+"show": "Internet ke *testosterone boosters*?",
+"tts": "और अब बात इंटरनेट पर बिकने वाले टेस्टोस्टेरोन बूस्टर्स की।",
+"m": "pill",
+"fx": "warn",
+"p": {
+"color": "#7c5cff"
+}
+},
+{
+"show": "Zyaadatar ke peeche *pakka science nahi*",
+"tts": "रिसर्च में ज़्यादातर बूस्टर्स के बड़े दावों के पीछे पक्का साइंस नहीं मिला। कुछ में मिलावट भी पाई गई।",
+"m": "pill",
+"fx": "x",
+"p": {
+"color": "#7c5cff"
+}
+},
+{
+"show": "Khud se *hormone injection*: bahut khatarnaak",
+"tts": "और जिम में खुद से हार्मोन इंजेक्शन लेना बहुत खतरनाक है। इससे शरीर का अपना हार्मोन बनना बंद हो सकता है, और दिल पर भी असर हो सकता है।",
+"m": "heart",
+"fx": "warn"
+},
+{
+"show": "Testosterone check: *subah ka blood test*",
+"tts": "शक है तो सुबह के समय टेस्टोस्टेरोन का ब्लड टेस्ट होता है। रिपोर्ट डॉक्टर ही ठीक से समझा सकते हैं।",
+"m": "drop",
+"fx": "check",
+"p": {
+"color": "#ff5d73"
+}
+},
+{
+"show": "Lakshan + report = *doctor* tay karega",
+"tts": "इलाज की ज़रूरत है या नहीं, ये लक्षण और रिपोर्ट दोनों देखकर डॉक्टर ही तय करेंगे।",
+"m": "bust",
+"fx": "good",
+"p": {
+"organ": "heart"
+}
+},
+{
+"type": "chapter",
+"n": 9,
+"of": 9,
+"label": "PLAN",
+"title": "Testosterone ka plan: *aaj se*",
+"tts": "अब बात करते हैं प्लान की, जो तुम आज से शुरू कर सकते हो।"
+},
+{
+"type": "list",
+"show": "Raat ka *plan*",
+"items": [
+"Roz *7-8 ghante* neend, fix time",
+"Sone se 1 ghanta pehle *phone door*",
+"Kamra andhera aur thanda"
+],
+"tts": "रात का प्लान: रोज़ सात से आठ घंटे की नींद, सोने से एक घंटा पहले फोन दूर, और कमरा अंधेरा और ठंडा।",
+"m": "bed"
+},
+{
+"type": "list",
+"show": "Din ka *plan*",
+"items": [
+"Subah *15-20 min* dhoop",
+"Hafte mein *3 din* strength training",
+"Roz 30 min tez walk"
+],
+"tts": "दिन का प्लान: सुबह पंद्रह बीस मिनट धूप, हफ्ते में तीन दिन स्ट्रेंथ ट्रेनिंग, और रोज़ तीस मिनट तेज़ चलना।",
+"m": "dumbbell"
+},
+{
+"type": "list",
+"show": "Khaane ka *plan*",
+"items": [
+"Har meal mein *protein*",
+"Cheeni, cold drink, packet food *kam*",
+"Badaam, akhrot, beej, thoda ghee"
+],
+"tts": "खाने का प्लान: हर खाने में प्रोटीन, चीनी और पैकेट वाला खाना कम, और बादाम, अखरोट, बीज जैसे अच्छे फैट।",
+"m": "plate"
+},
+{
+"type": "list",
+"show": "Dimaag ka *plan*",
+"items": [
+"Roz *10 min* dheemi saans",
+"Sharaab band ya bahut kam",
+"Cigarette chhodne mein madad lo"
+],
+"tts": "दिमाग का प्लान: रोज़ दस मिनट धीमी साँस, शराब बंद या बहुत कम, और सिगरेट छोड़ने में मदद लो।",
+"m": "brain"
+},
+{
+"show": "Pet ki charbi *5-10%* kam karo",
+"tts": "और अगर पेट बढ़ा हुआ है, तो धीरे धीरे पाँच से दस प्रतिशत वज़न कम करना सबसे बड़ा कदम है।",
+"m": "waist",
+"fx": "good"
+},
+{
+"show": "Farak dikhne mein *8-12 hafte* lagenge",
+"tts": "सब्र रखो। इन आदतों का असर दिखने में आठ से बारह हफ्ते लग सकते हैं।",
+"m": "clock",
+"fx": "good"
+},
+{
+"show": "Har hafte *ek aadat*, ek saath sab nahi",
+"tts": "एक साथ सब कुछ मत बदलो। हर हफ्ते एक आदत पकड़ो।",
+"m": "battery",
+"fx": "good",
+"p": {
+"from": 0.3,
+"to": 0.95
+}
+},
+{
+"show": "Thakaan, udaasi lambi chale? *Doctor se milo*",
+"tts": "और अगर लंबे समय से थकान, उदासी, या मसल्स कमज़ोर हो रही हैं, तो खुद अंदाज़ा मत लगाओ, डॉक्टर से मिलो।",
+"m": "bust",
+"fx": "warn",
+"p": {
+"organ": "brain"
+}
+},
+{
+"show": "Yaad rakho: *jaadu nahi*, roz ki aadatein",
+"tts": "याद रखो, हार्मोन कोई जादू की गोली से नहीं, रोज़ की छोटी आदतों से संभलते हैं।",
+"m": "hormone",
+"fx": "good"
+},
+{
+"type": "comments",
+"show": "In 8 mein se tumhari *sabse badi galti* kaunsi?",
+"lines": [
+"Meri neend sabse kam hai",
+"Pet ki charbi...",
+"Aaj se walk shuru!"
+],
+"tts": "इन आठ में से तुम्हारी सबसे बड़ी वजह कौन सी है? कमेंट में नंबर लिखो। मैं सबके कमेंट पढ़ता हूँ।",
+"m": "hormone"
+},
+{
+"type": "follow",
+"show": "Aisi aur *science + ayurveda* videos",
+"tts": "वीडियो अच्छा लगा तो लाइक करो, अपने दोस्तों को भेजो, और ऐसी और साइंस और आयुर्वेद वाली वीडियो के लिए लियोवेदा को फॉलो करो। मिलते हैं अगली वीडियो में।"
+}
+]
+}

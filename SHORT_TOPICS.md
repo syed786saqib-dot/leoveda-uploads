@@ -2,10 +2,10 @@
 
 Style: doc3d (9:16), voice Edge hi-IN-MadhurNeural, 60-90 sec, ~15-18 beats, hook in first beat, fix/tips, disclaimer if medical,
 comments + FOLLOW beats. No sexual-enhancement or performance claims; supplements only "doctor ki salah se".
-Template: /home/user/build_shorts_60_62_3d.py (copy, one topic per file is fine). Already-made topics are in /home/user/topics_viral.json — never repeat one.
+Engine: engine/ (OpenMotion/HyperFrames, see engine/README.md). Template: engine/scripts/day67_bhige_badaam.json. Never repeat a topic already in queue.json or engine/scripts.
 Posts to YouTube Shorts + Instagram Reels (@leoveda_official only).
 
-- [ ] Raat Ko Bhige Badaam: Sach Kya Hai?
+- [x] Day 67: Raat Ko Bhige Badaam: Sach Kya Hai?
 - [ ] Khaali Pet Garam Paani: Fayda Ya Myth?
 - [ ] Haldi Wala Doodh: Science Kya Kehta Hai?
 - [ ] Aankhon Ke Neeche Kaale Ghere Kyun?
