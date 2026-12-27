@@ -159,6 +159,18 @@
    "done": {
     "youtube": "lTTYweTX964"
    }
+  },
+  {
+   "day": 68,
+   "folder": "queue/day68",
+   "kind": "long",
+   "status": "pending",
+   "platforms": [
+    "youtube"
+   ],
+   "posted_on": null,
+   "done": {},
+   "media_removed": false
   }
  ]
 }

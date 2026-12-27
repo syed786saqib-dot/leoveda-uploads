@@ -14,21 +14,23 @@ const root = path.dirname(new URL(import.meta.url).pathname);
 const long = spec.format !== "short";
 const [W, H] = long ? [1280, 720] : [1080, 1920];
 const frame = spec.out.replace(/\.\w+$/, "_frame.png");
-execFileSync("ffmpeg", ["-v", "error", "-y", "-ss", String(spec.at ?? 5), "-i", spec.video, "-frames:v", "1", frame]);
+// long: keep only the right part of the frame (the 3D subject), never the on-screen text
+const crop = long ? ["-vf", "crop=iw*0.48:ih:iw*0.52:0"] : ["-vf", "crop=iw:ih*0.62:0:ih*0.34"];
+execFileSync("ffmpeg", ["-v", "error", "-y", "-ss", String(spec.at ?? 5), "-i", spec.video, "-frames:v", "1", ...crop, frame]);
 const b64 = (p) => "data:image/png;base64," + fs.readFileSync(p).toString("base64");
 const font = (w, f) => `@font-face{font-family:Pop;font-weight:${w};src:url(data:font/ttf;base64,${fs.readFileSync(path.join(root, "fonts", f)).toString("base64")})}`;
 const esc = (s) => s.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
 const title = esc(spec.title).split("\n").map((l) => `<div>${l.replace(/\*([^*]+)\*/g, '<span class="hl">$1</span>')}</div>`).join("");
 
 const css = long
-  ? `#art{position:absolute;right:-120px;top:-40px;width:980px;height:800px;background:url(${b64(frame)}) 78% 50%/1600px auto no-repeat;
-       -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);}
+  ? `#art{position:absolute;right:-30px;top:0;width:800px;height:720px;background:url(${b64(frame)}) 50% 50%/cover no-repeat;
+       -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 35%);}
      #t{position:absolute;left:52px;top:110px;width:720px;font-size:84px;line-height:1.02}
      #big{position:absolute;left:44px;bottom:36px;width:170px;height:170px;font-size:130px}
      #sub{position:absolute;left:236px;bottom:78px;font-size:46px}
      #badge{position:absolute;right:34px;top:30px;font-size:34px}
      #brand{position:absolute;right:38px;bottom:30px;font-size:26px}`
-  : `#art{position:absolute;left:0;top:520px;width:1080px;height:1400px;background:url(${b64(frame)}) 50% 62%/1080px auto no-repeat}
+  : `#art{position:absolute;left:0;top:560px;width:1080px;height:1360px;background:url(${b64(frame)}) 50% 50%/cover no-repeat;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%)}
      #t{position:absolute;left:60px;right:60px;top:180px;font-size:118px;line-height:1.04;text-align:center}
      #big{position:absolute;left:440px;top:1500px;width:200px;height:200px;font-size:150px}
      #sub{position:absolute;left:0;right:0;top:1730px;text-align:center;font-size:60px}
