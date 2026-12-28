@@ -1,0 +1,18 @@
+{"id":"day69_khaali_pet_garam_paani","day":69,"format":"short","rate":"+12%","beats":[
+ {"show":"Subah khaali pet *garam paani*: fayda ya myth?","tts":"सुबह खाली पेट गरम पानी, सच में फायदेमंद है? या बस एक मिथ?","m":"glass","p":{"color":"#7cc8ff","level":0.8},"tag":"SACH YA MYTH?"},
+ {"show":"7-8 ghante neend = *paani ki kami*","tts":"सात आठ घंटे सोने के बाद शरीर में पानी थोड़ा कम हो जाता है।","m":"bed","fx":"night"},
+ {"show":"Pehla fayda: body *hydrate*","tts":"तो पहला फायदा: सुबह का पानी शरीर को फिर से हाइड्रेट करता है।","m":"drop","fx":"good"},
+ {"show":"Pet *jaagta* hai, potty mein aasaani","tts":"पानी पीने से आंतें हरकत में आती हैं। कई लोगों को सुबह पेट साफ होने में आसानी होती है।","m":"intestine","fx":"good","tag":"KABZ"},
+ {"show":"Garam paani: kuch logon ko *halka* lagta hai","tts":"गुनगुना पानी कई लोगों को पेट के लिए हल्का और आरामदायक लगता है।","m":"stomach","fx":"good"},
+ {"show":"Ab *myth* suno","tts":"अब मिथ सुनो।","m":"glass","p":{"color":"#7cc8ff","level":0.8},"fx":"warn","tag":"MYTH"},
+ {"show":"Garam paani *charbi nahi pighlata*","tts":"गरम पानी चर्बी नहीं पिघलाता। ये कोई जादू नहीं है।","m":"fat","fx":"x"},
+ {"show":"*Detox*? Ye kaam liver aur kidney ka hai","tts":"और डिटॉक्स का काम तुम्हारा लिवर और किडनी करते हैं, पानी उनकी मदद करता है बस।","m":"liver"},
+ {"show":"Thanda ho ya garam: *paani peena* asli baat","tts":"ठंडा हो या गरम, असली फायदा पानी पीने से है।","m":"drop"},
+ {"show":"Bahut garam *nahi*! Muh aur gala jal sakta hai","tts":"ध्यान दो, बहुत गरम पानी मत पियो। मुँह और गला जल सकता है।","m":"glass","p":{"color":"#ff7a59","level":0.8},"fx":"warn","tag":"DHYAAN DO"},
+ {"show":"Nimbu-shahad? Shahad mein *cheeni* bhi hai","tts":"नींबू शहद डालते हो? याद रखो, शहद में भी चीनी होती है। डायबिटीज़ है तो ध्यान रखो।","m":"sugar","fx":"warn"},
+ {"type":"list","show":"Leoveda *Tarika*","items":["Uthte hi *1-2 glass* gunguna paani","Ghoont ghoont, *dheere* piyo","Phir 15-20 min baad nashta"],"tts":"तरीका: उठते ही एक दो गिलास गुनगुना पानी, घूँट घूँट पियो, फिर पंद्रह बीस मिनट बाद नाश्ता।","m":"glass","p":{"color":"#7cc8ff","level":0.8}},
+ {"show":"Ayurveda: *ushna jal* agni ke liye achchha","tts":"आयुर्वेद में गुनगुने पानी को पाचन की अग्नि के लिए अच्छा माना गया है।","m":"herb","p":{"herb":"leaf"},"tag":"AYURVEDA"},
+ {"show":"Kidney ya dil ki bimari? *Doctor* se poocho","tts":"किडनी या दिल की बीमारी है, तो पानी कितना पीना है, डॉक्टर से पूछो।","m":"kidney","fx":"warn"},
+ {"type":"comments","show":"Tum subah *pehle kya* peete ho?","lines":["Garam paani 💧","Seedha chai ☕","Aaj se paani!"],"tts":"तुम सुबह सबसे पहले क्या पीते हो? कमेंट करो।","m":"chai"},
+ {"type":"follow","show":"Aisi aur *sach wali* health tips","tts":"ऐसी और हेल्थ टिप्स के लिए लियोवेदा को फॉलो करो।"}
+]}
