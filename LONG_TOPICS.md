@@ -8,7 +8,7 @@ Engine: engine/ (OpenMotion/HyperFrames, see engine/README.md). Template: engine
 - [x] Day 65: Acidity aur Gas: 8 Galtiyan Jo Roz Karte Ho
 - [x] Day 66: Mardon Mein Baal Jhadna: 8 Asli Wajah
 - [x] Day 68: Testosterone Kyun Girta Hai? 8 Asli Wajah (lifestyle only, no product claims)
-- [ ] Sugar/Diabetes Ke 8 Shuruaati Signs
+- [x] Day 70: Sugar/Diabetes Ke 8 Shuruaati Signs
 - [ ] Kabz (Constipation): 8 Wajah Aur Aasaan Ilaaj
 - [ ] Uric Acid Badhne Ki 8 Wajah
 - [ ] Fatty Liver: 8 Signs Aur Kaise Theek Kare

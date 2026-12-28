@@ -1,0 +1,635 @@
+{
+"id": "day70_diabetes_signs",
+"day": 70,
+"format": "long",
+"disclaimer": "Sirf jaankaari ke liye. Jaanch aur ilaaj ke liye doctor se milein. Dawai khud se band na karein.",
+"beats": [
+{
+"show": "Sugar *chupchaap* aati hai",
+"tts": "शुगर, यानी डायबिटीज़, अक्सर चुपचाप आती है। सालों तक पता ही नहीं चलता।",
+"m": "drop",
+"fx": "warn",
+"tag": "DIABETES",
+"p": {
+"color": "#ff5d73"
+}
+},
+{
+"type": "stat",
+"value": 10,
+"suf": " crore+",
+"show": "India mein *10 crore+* logon ko diabetes",
+"tts": "एक बड़ी भारतीय स्टडी के हिसाब से भारत में दस करोड़ से ज़्यादा लोगों को डायबिटीज़ है।",
+"m": "cells",
+"p": {
+"color": "#d62839"
+}
+},
+{
+"type": "stat",
+"value": 13,
+"suf": " crore+",
+"show": "Aur *13 crore+* prediabetes mein",
+"tts": "और तेरह करोड़ से ज़्यादा लोग प्रीडायबिटीज़ में हैं, यानी खतरे की लाइन पर।",
+"m": "cells",
+"p": {
+"color": "#d62839"
+}
+},
+{
+"show": "Kya hota hai? Khoon mein *sugar* jama",
+"tts": "डायबिटीज़ में खाने से आई शुगर सेल्स के अंदर ठीक से नहीं जा पाती, और खून में जमा होती रहती है।",
+"m": "cells",
+"fx": "warn",
+"p": {
+"color": "#ffffff"
+}
+},
+{
+"show": "Chaabi: *insulin*",
+"tts": "शुगर को सेल्स के अंदर ले जाने वाली चाबी है इंसुलिन, जो पैंक्रियाज़ बनाता है।",
+"m": "hormone",
+"p": {
+"color": "#3fb2ff"
+}
+},
+{
+"show": "Insulin kam, ya *kaam nahi karta*",
+"tts": "टाइप टू डायबिटीज़ में या तो इंसुलिन कम बनता है, या शरीर उस पर ठीक से रिस्पॉन्ड नहीं करता।",
+"m": "hormone",
+"fx": "x",
+"p": {
+"color": "#3fb2ff"
+}
+},
+{
+"show": "Body *signal* deti hai, hum ignore karte hain",
+"tts": "लेकिन शरीर शुरू में ही कुछ सिग्नल देता है। हम उन्हें थकान या उम्र समझ कर टाल देते हैं।",
+"m": "bust",
+"fx": "warn",
+"p": {
+"organ": "brain"
+}
+},
+{
+"show": "Aaj: *8 shuruaati signs* + kab test karayein",
+"tts": "आज देखेंगे आठ शुरुआती साइन, हर साइन के पीछे का साइंस, और कब टेस्ट कराना चाहिए। चलो शुरू करते हैं।",
+"m": "drop",
+"fx": "good",
+"p": {
+"color": "#ff5d73"
+}
+},
+{
+"type": "chapter",
+"n": 1,
+"of": 8,
+"label": "SIGN",
+"title": "Baar baar *peshaab*",
+"tts": "साइन नंबर एक: बार बार पेशाब आना।"
+},
+{
+"show": "Raat ko *2-3 baar* uthna padta hai?",
+"tts": "क्या रात को दो तीन बार पेशाब के लिए उठना पड़ता है?",
+"m": "bed",
+"fx": "night"
+},
+{
+"show": "Khoon mein sugar zyada → *kidney* overtime",
+"tts": "जब खून में शुगर बहुत ज़्यादा होती है, तो किडनी उसे बाहर निकालने के लिए ओवरटाइम करती है।",
+"m": "kidney",
+"fx": "warn"
+},
+{
+"show": "Sugar ke saath *paani* bhi bahar",
+"tts": "शुगर अकेले बाहर नहीं जाती, अपने साथ पानी भी खींच कर ले जाती है। इसलिए पेशाब बार बार और ज़्यादा।",
+"m": "drop",
+"fx": "warn"
+},
+{
+"show": "Isliye body *paani kho* deti hai",
+"tts": "नतीजा: शरीर से पानी निकलता रहता है, और अगला साइन शुरू होता है।",
+"m": "glass",
+"fx": "x",
+"p": {
+"level": 0.25
+}
+},
+{
+"show": "Fark samjho: zyada paani piya ya *sugar*?",
+"tts": "अगर तुमने दिन में ज़्यादा पानी या चाय पी है, तो पेशाब ज़्यादा आना नॉर्मल है। फर्क तब है जब बिना वजह रोज़ ऐसा हो।",
+"m": "glass"
+},
+{
+"show": "Bujurgon mein: *prostate* bhi wajah",
+"tts": "बड़ी उम्र के मर्दों में बार बार पेशाब प्रोस्टेट की वजह से भी हो सकता है। इसलिए अंदाज़ा नहीं, जाँच ज़रूरी है।",
+"m": "bust",
+"fx": "check",
+"p": {
+"organ": "kidney"
+}
+},
+{
+"show": "Dhyaan do: *naya* badlaav hai ya nahi",
+"tts": "ध्यान दो, अगर ये बदलाव नया है और हफ्तों से चल रहा है, तो इसे इग्नोर मत करो।",
+"m": "clock"
+},
+{
+"type": "chapter",
+"n": 2,
+"of": 8,
+"label": "SIGN",
+"title": "Bahut zyada *pyaas*",
+"tts": "साइन नंबर दो: बहुत ज़्यादा प्यास।"
+},
+{
+"show": "Paani piyo, phir bhi *gala sookha*",
+"tts": "पानी पीते रहो, फिर भी गला सूखा, मुँह सूखा।",
+"m": "glass",
+"fx": "warn",
+"p": {
+"level": 0.3
+}
+},
+{
+"show": "Dimaag ko signal: *paani chahiye*",
+"tts": "क्योंकि शरीर पेशाब में पानी खो रहा है, दिमाग लगातार प्यास का सिग्नल भेजता है।",
+"m": "brain",
+"fx": "warn"
+},
+{
+"show": "Galti: *cold drink, juice* se pyaas bujhana",
+"tts": "और सबसे बड़ी गलती? प्यास बुझाने के लिए कोल्ड ड्रिंक या पैकेट जूस पीना।",
+"m": "sugar",
+"fx": "x"
+},
+{
+"show": "Isse sugar *aur badhti* hai",
+"tts": "इससे खून में शुगर और बढ़ती है, और चक्कर और तेज़ हो जाता है।",
+"m": "drop",
+"fx": "warn",
+"p": {
+"color": "#ff5d73"
+}
+},
+{
+"show": "Sardi mein bhi *pyaas*? Ye alag sign",
+"tts": "सर्दियों में भी अगर बहुत प्यास लगती है, तो ये आम बात नहीं है।",
+"m": "drop",
+"fx": "warn"
+},
+{
+"show": "Pyaas lage toh: *saada paani*",
+"tts": "प्यास लगे तो सादा पानी, और अगर प्यास असामान्य लगे तो शुगर चेक कराओ।",
+"m": "glass",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 3,
+"of": 8,
+"label": "SIGN",
+"title": "Khaane ke baad bhi *bhookh*",
+"tts": "साइन नंबर तीन: खाने के बाद भी भूख।"
+},
+{
+"show": "Abhi khaaya, phir bhi *bhookh*?",
+"tts": "अभी खाना खाया, और थोड़ी देर में फिर भूख?",
+"m": "plate",
+"fx": "warn"
+},
+{
+"show": "Khoon mein sugar bharpoor, par *cells bhookhe*",
+"tts": "खून में शुगर भरपूर है, लेकिन इंसुलिन ठीक से काम न करे तो सेल्स तक ऊर्जा नहीं पहुँचती।",
+"m": "cells",
+"fx": "x",
+"p": {
+"color": "#ffffff"
+}
+},
+{
+"show": "Cells chillaate hain: *aur khao*",
+"tts": "सेल्स भूखे रहते हैं और दिमाग को बार बार खाने का सिग्नल भेजते हैं।",
+"m": "brain",
+"fx": "warn"
+},
+{
+"show": "Khaas kar *meetha* khaane ka mann",
+"tts": "खास कर मीठा और मैदा खाने का मन बहुत करता है।",
+"m": "sugar",
+"fx": "warn"
+},
+{
+"show": "Meetha → sugar spike → *crash* → phir bhookh",
+"tts": "मीठा खाओ, शुगर तेज़ी से ऊपर जाती है, फिर तेज़ी से गिरती है, और फिर से भूख लगती है। ये एक चक्कर है।",
+"m": "gauge",
+"fx": "warn",
+"p": {
+"to": 0.9
+}
+},
+{
+"show": "Sabut anaaj, *dheere* pachne wala khaana",
+"tts": "मैदे की जगह साबुत अनाज, जो धीरे पचता है, और शुगर को धीरे धीरे बढ़ाता है।",
+"m": "herb",
+"fx": "good",
+"p": {
+"herb": "seeds",
+"color": "#c9a23a"
+}
+},
+{
+"show": "Fix: har meal mein *protein + fiber*",
+"tts": "फिक्स: हर खाने में प्रोटीन और फाइबर, जैसे दाल, सब्ज़ी, सलाद, दही। ये भूख को शांत रखते हैं।",
+"m": "plate",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 4,
+"of": 8,
+"label": "SIGN",
+"title": "Bina wajah *wazan kam*",
+"tts": "साइन नंबर चार: बिना वजह वज़न कम होना।"
+},
+{
+"show": "Diet nahi, gym nahi, phir bhi *wazan gir raha*",
+"tts": "ना डाइट, ना जिम, फिर भी वज़न अपने आप गिर रहा है?",
+"m": "scale",
+"fx": "warn"
+},
+{
+"show": "Energy na mile toh body *charbi aur muscle* jalati hai",
+"tts": "जब सेल्स को शुगर से ऊर्जा नहीं मिलती, तो शरीर चर्बी और मसल्स तोड़ कर ऊर्जा बनाता है।",
+"m": "fat",
+"fx": "warn"
+},
+{
+"show": "Saath mein *paani* bhi nikal raha",
+"tts": "और पेशाब में पानी और कैलोरी भी निकल रही है।",
+"m": "drop",
+"fx": "x"
+},
+{
+"show": "Ye sign *serious* hai",
+"tts": "बिना वजह वज़न गिरना गंभीर साइन है। इसे अच्छी खबर मत समझो।",
+"m": "scale",
+"fx": "warn",
+"tag": "DHYAAN DO"
+},
+{
+"show": "Type 1 mein ye *tezi* se hota hai",
+"tts": "टाइप वन डायबिटीज़ में, जो अक्सर कम उम्र में होती है, ये वज़न बहुत तेज़ी से गिरता है।",
+"m": "scale",
+"fx": "warn"
+},
+{
+"show": "Turant *doctor* aur test",
+"tts": "अगर ऐसा हो रहा है, तो जल्दी डॉक्टर को दिखाओ और जाँच कराओ।",
+"m": "bust",
+"fx": "check",
+"p": {
+"organ": "heart"
+}
+},
+{
+"type": "chapter",
+"n": 5,
+"of": 8,
+"label": "SIGN",
+"title": "Hamesha *thakaan*",
+"tts": "साइन नंबर पाँच: हमेशा थकान।"
+},
+{
+"show": "Subah utho, phir bhi *thake hue*",
+"tts": "सुबह उठते ही थकान, दोपहर में आँखें भारी।",
+"m": "battery",
+"fx": "warn",
+"p": {
+"from": 0.8,
+"to": 0.15
+}
+},
+{
+"show": "Fuel hai, par *engine tak nahi* pahunchta",
+"tts": "ईंधन टंकी में है, पर इंजन तक नहीं पहुँच रहा। यही हाल सेल्स का है।",
+"m": "cells",
+"p": {
+"color": "#ffffff"
+}
+},
+{
+"show": "Paani ki kami bhi *thakaata* hai",
+"tts": "ऊपर से पानी की कमी भी थकान और सुस्ती बढ़ाती है।",
+"m": "glass",
+"fx": "warn",
+"p": {
+"level": 0.3
+}
+},
+{
+"show": "Khaane ke baad *neend*? Sugar spike-crash",
+"tts": "खाने के बाद बहुत नींद आना भी शुगर के ऊपर नीचे होने से जुड़ा हो सकता है।",
+"m": "bed",
+"fx": "warn"
+},
+{
+"show": "Chidchidapan, *dhyaan na lagna*",
+"tts": "शुगर ऊपर नीचे हो तो चिड़चिड़ापन और काम में ध्यान न लगना भी हो सकता है।",
+"m": "brain",
+"fx": "warn"
+},
+{
+"show": "Khaane ke baad walk: *thakaan kam*",
+"tts": "खाने के बाद दस मिनट टहलने से शुगर का स्पाइक कम होता है, और सुस्ती भी कम लगती है।",
+"m": "clock",
+"fx": "good"
+},
+{
+"show": "Thakaan ki kai wajah, *test* se pata chalega",
+"tts": "थकान की कई वजहें होती हैं, लेकिन लंबी थकान में शुगर टेस्ट ज़रूर शामिल करो।",
+"m": "drop",
+"fx": "check",
+"p": {
+"color": "#ff5d73"
+}
+},
+{
+"type": "chapter",
+"n": 6,
+"of": 8,
+"label": "SIGN",
+"title": "*Dhundhli* nazar",
+"tts": "साइन नंबर छह: धुंधली नज़र।"
+},
+{
+"show": "Kabhi saaf, kabhi *dhundhla*",
+"tts": "कभी साफ दिखता है, कभी धुंधला? चश्मे का नंबर बार बार बदल रहा है?",
+"m": "eye",
+"fx": "warn"
+},
+{
+"show": "Sugar badhe toh aankh ke *lens* mein paani",
+"tts": "शुगर ज़्यादा हो तो आँख के लेंस में पानी का संतुलन बदलता है, और फोकस बिगड़ता है।",
+"m": "eye"
+},
+{
+"show": "Lambe samay mein: *retina* ki naso par asar",
+"tts": "और लंबे समय तक बिना कंट्रोल की शुगर आँख के पर्दे, यानी रेटिना की नसों को नुकसान पहुँचा सकती है।",
+"m": "eye",
+"fx": "x"
+},
+{
+"show": "Shuru mein *dard nahi* hota",
+"tts": "शुरुआत में आँख में कोई दर्द नहीं होता। इसलिए नुकसान का पता देर से चलता है।",
+"m": "eye",
+"fx": "warn"
+},
+{
+"show": "Sugar control → nazar *wapas saaf*",
+"tts": "अच्छी बात: शुरुआती धुंधलापन अक्सर शुगर कंट्रोल होने पर ठीक हो जाता है।",
+"m": "eye",
+"fx": "good"
+},
+{
+"show": "Diabetes ho toh: *saal mein ek baar* aankh check",
+"tts": "डायबिटीज़ है तो साल में एक बार आँखों की जाँच ज़रूर कराओ।",
+"m": "eye",
+"fx": "check"
+},
+{
+"type": "chapter",
+"n": 7,
+"of": 8,
+"label": "SIGN",
+"title": "Ghav *der se* bharna",
+"tts": "साइन नंबर सात: घाव देर से भरना और बार बार इन्फेक्शन।"
+},
+{
+"show": "Chhoti chot, par *hafton* tak",
+"tts": "छोटी सी चोट, और ठीक होने में हफ्तों लग रहे हैं?",
+"m": "clock",
+"fx": "warn"
+},
+{
+"show": "Zyada sugar → *khoon ka bahaav* aur immunity kamzor",
+"tts": "ज़्यादा शुगर खून के बहाव और इम्यूनिटी के सेल्स दोनों को कमज़ोर करती है।",
+"m": "cells",
+"fx": "warn",
+"p": {
+"color": "#d62839"
+}
+},
+{
+"show": "Bacteria aur fungus ko *sugar pasand*",
+"tts": "और बैक्टीरिया और फंगस को शुगर बहुत पसंद है।",
+"m": "bacteria",
+"fx": "warn"
+},
+{
+"show": "Baar baar: *skin, peshaab, fungal* infection",
+"tts": "इसलिए बार बार त्वचा, पेशाब या फंगल इन्फेक्शन होना भी एक साइन हो सकता है।",
+"m": "bacteria",
+"fx": "x"
+},
+{
+"show": "Masoodon se *khoon*, baar baar chhaale",
+"tts": "मसूड़ों से खून आना और मसूड़ों की बीमारी भी डायबिटीज़ में ज़्यादा होती है।",
+"m": "bacteria",
+"fx": "warn"
+},
+{
+"show": "Chot par *haldi-mitti* nahi, saaf safai",
+"tts": "घाव पर घरेलू लेप लगाने से पहले साफ पानी से धोओ, और ठीक न हो तो डॉक्टर को दिखाओ।",
+"m": "drop",
+"fx": "check"
+},
+{
+"show": "Pairon ka *khaas dhyaan*",
+"tts": "डायबिटीज़ वालों को पैरों का खास ध्यान रखना चाहिए। रोज़ पैर देखो, नंगे पैर मत चलो।",
+"m": "bone",
+"fx": "check"
+},
+{
+"type": "chapter",
+"n": 8,
+"of": 8,
+"label": "SIGN",
+"title": "Jhunjhunahat aur *kaali gardan*",
+"tts": "साइन नंबर आठ: हाथ पैर में झुनझुनी, और गर्दन पर काले धब्बे।"
+},
+{
+"show": "Haath-pair mein *jhunjhunahat*, sunnpan",
+"tts": "हाथ पैरों में झुनझुनी, सुई चुभने जैसा, या सुन्नपन?",
+"m": "nerve",
+"fx": "warn"
+},
+{
+"show": "Zyada sugar *naso* ko nuksaan deti hai",
+"tts": "लंबे समय तक ज़्यादा शुगर नसों को नुकसान पहुँचा सकती है। इसे न्यूरोपैथी कहते हैं।",
+"m": "nerve",
+"fx": "x"
+},
+{
+"show": "Gardan, bagal mein *kaale, mote* dhabbe",
+"tts": "और गर्दन के पीछे या बगल में काली, मोटी, मखमली त्वचा?",
+"m": "bust",
+"fx": "warn"
+},
+{
+"show": "Ye *insulin resistance* ka sign ho sakta hai",
+"tts": "इसे एकैंथोसिस निग्रिकेंस कहते हैं। ये अक्सर इंसुलिन रेज़िस्टेंस का संकेत होता है। इसे मैल समझ कर रगड़ो मत।",
+"m": "hormone",
+"fx": "warn",
+"p": {
+"color": "#3fb2ff"
+}
+},
+{
+"show": "Pehle *pairon* mein, raat ko zyada",
+"tts": "ये झुनझुनी अक्सर पहले पैरों की उंगलियों में शुरू होती है, और रात को ज़्यादा महसूस होती है।",
+"m": "nerve",
+"fx": "warn"
+},
+{
+"show": "Pair sunn → chot ka *pata nahi* chalta",
+"tts": "पैर सुन्न हों तो चोट का पता नहीं चलता, और छोटा घाव बड़ा बन सकता है।",
+"m": "bone",
+"fx": "x"
+},
+{
+"show": "Pet ki charbi + ye dhabbe = *test karao*",
+"tts": "पेट पर चर्बी और ये धब्बे, दोनों हों तो जल्दी शुगर टेस्ट कराओ।",
+"m": "waist",
+"fx": "check",
+"p": {
+"big": true
+}
+},
+{
+"type": "chapter",
+"n": 9,
+"of": 9,
+"label": "PLAN",
+"title": "Sugar ka plan: *aaj se*",
+"tts": "अब बात करते हैं प्लान की। पहले टेस्ट, फिर आदतें।"
+},
+{
+"type": "list",
+"show": "Kaunse *test*?",
+"items": [
+"*Fasting sugar*: 100-125 = prediabetes, 126+ = diabetes",
+"*HbA1c*: 5.7-6.4% = prediabetes, 6.5%+ = diabetes",
+"Report hamesha *doctor* ko dikhao"
+],
+"tts": "कौन से टेस्ट? फास्टिंग शुगर: सौ से एक सौ पच्चीस प्रीडायबिटीज़, एक सौ छब्बीस या ज़्यादा डायबिटीज़। एचबीए वन सी: पाँच दशमलव सात से छह दशमलव चार प्रीडायबिटीज़, छह दशमलव पाँच या ज़्यादा डायबिटीज़। रिपोर्ट हमेशा डॉक्टर को दिखाओ।",
+"m": "drop"
+},
+{
+"type": "list",
+"show": "Kab test karayein?",
+"items": [
+"Umar *30+* (Indians mein jaldi risk)",
+"Family mein diabetes",
+"Pet ki charbi, BP, kam activity"
+],
+"tts": "कब टेस्ट कराएं? तीस साल के बाद, परिवार में डायबिटीज़ हो, पेट की चर्बी हो, बीपी हो, या दिन भर बैठे रहते हो।",
+"m": "clock"
+},
+{
+"type": "stat",
+"value": 58,
+"suf": "%",
+"show": "Prediabetes mein lifestyle se risk *58%* tak kam",
+"tts": "एक बड़ी अमेरिकी स्टडी में प्रीडायबिटीज़ वाले लोगों ने लाइफस्टाइल बदली, तो डायबिटीज़ का खतरा अट्ठावन प्रतिशत तक कम हुआ।",
+"m": "battery",
+"tag": "RESEARCH",
+"p": {
+"from": 0.3,
+"to": 0.9
+}
+},
+{
+"type": "list",
+"show": "Roz ka *plan*",
+"items": [
+"Har khaane ke baad *10 min walk*",
+"Cold drink, mithai, maida *kam*",
+"Thali: *aadhi sabzi*, protein, thoda chawal-roti"
+],
+"tts": "रोज़ का प्लान: हर खाने के बाद दस मिनट टहलो। कोल्ड ड्रिंक, मिठाई, मैदा कम। थाली में आधी सब्ज़ी, एक हिस्सा प्रोटीन, और थोड़ा चावल रोटी।",
+"m": "plate"
+},
+{
+"type": "list",
+"show": "Aur *3 aadatein*",
+"items": [
+"Wazan *5-7%* kam",
+"Roz *7 ghante* neend",
+"Hafte mein *150 min* exercise"
+],
+"tts": "और तीन आदतें: वज़न पाँच से सात प्रतिशत कम, रोज़ सात घंटे की नींद, और हफ्ते में डेढ़ सौ मिनट एक्सरसाइज़।",
+"m": "dumbbell"
+},
+{
+"show": "Ayurveda: *methi dana* par kuch research",
+"tts": "आयुर्वेद में मेथी दाना शुगर के लिए जाना जाता है, और इस पर कुछ रिसर्च भी है।",
+"m": "herb",
+"tag": "AYURVEDA",
+"p": {
+"herb": "seeds",
+"color": "#c9a23a"
+}
+},
+{
+"show": "Lekin *dawai ki jagah* nahi, doctor ki salah se",
+"tts": "लेकिन ये दवाई की जगह नहीं है। कोई भी जड़ी बूटी डॉक्टर की सलाह से, और शुगर की दवाई खुद से कभी बंद मत करो।",
+"m": "pill",
+"fx": "warn"
+},
+{
+"show": "Bahut zyada sugar + ulti, behoshi = *emergency*",
+"tts": "अगर शुगर बहुत ज़्यादा हो और उल्टी, बहुत कमज़ोरी या बेहोशी जैसा लगे, तो तुरंत अस्पताल जाओ।",
+"m": "heart",
+"fx": "warn",
+"tag": "EMERGENCY"
+},
+{
+"show": "Ek sign = diabetes *nahi*, par test zaroor",
+"tts": "याद रखो, इनमें से एक साइन होने का मतलब डायबिटीज़ नहीं है। लेकिन दो तीन साइन हों, तो टेस्ट ज़रूर कराओ।",
+"m": "drop",
+"fx": "check",
+"p": {
+"color": "#ff5d73"
+}
+},
+{
+"show": "Jaldi pakdo = *control aasaan*",
+"tts": "याद रखो, शुगर जितनी जल्दी पकड़ में आए, उतना कंट्रोल आसान।",
+"m": "drop",
+"fx": "good",
+"p": {
+"color": "#3ddc84"
+}
+},
+{
+"type": "comments",
+"show": "Tumne aakhri baar *sugar test* kab karaya?",
+"lines": [
+"Kabhi nahi...",
+"Pichhle saal",
+"Kal hi karaunga!"
+],
+"tts": "तुमने आखिरी बार शुगर टेस्ट कब कराया था? कमेंट में बताओ। और ये वीडियो अपने मम्मी पापा को ज़रूर भेजो।",
+"m": "drop",
+"p": {
+"color": "#ff5d73"
+}
+},
+{
+"type": "follow",
+"show": "Aisi aur *science + ayurveda* videos",
+"tts": "वीडियो काम का लगा तो लाइक करो, शेयर करो, और ऐसी और वीडियो के लिए लियोवेदा को फॉलो करो। मिलते हैं अगली वीडियो में।"
+}
+]
+}
