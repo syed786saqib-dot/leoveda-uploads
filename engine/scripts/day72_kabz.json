@@ -1,0 +1,587 @@
+{
+"id": "day72_kabz",
+"day": 72,
+"format": "long",
+"disclaimer": "Sirf jaankaari ke liye. Lambi kabz ya mal mein khoon ho toh doctor se milein.",
+"beats": [
+{
+"show": "Subah *pet saaf* nahi hota?",
+"tts": "सुबह पेट साफ नहीं होता? टॉयलेट में दस दस मिनट बैठना पड़ता है?",
+"m": "intestine",
+"fx": "warn",
+"tag": "KABZ"
+},
+{
+"type": "stat",
+"value": 22,
+"suf": "%",
+"show": "India mein lagbhag *22%* log kabz se pareshaan",
+"tts": "एक भारतीय सर्वे के हिसाब से लगभग बाईस प्रतिशत लोग कब्ज़ से परेशान हैं।",
+"m": "intestine",
+"tag": "SURVEY"
+},
+{
+"show": "Kabz matlab kya? *Hafte mein 3 baar se kam*",
+"tts": "कब्ज़ का मतलब: हफ्ते में तीन बार से कम पेट साफ होना, या सख्त मल, या ज़ोर लगाना पड़ना।",
+"m": "clock"
+},
+{
+"show": "Khaana pet se *aant* tak ka safar",
+"tts": "खाना पेट से होकर छोटी आंत, फिर बड़ी आंत तक जाता है।",
+"m": "stomach"
+},
+{
+"show": "Badi aant *paani sokhti* hai",
+"tts": "बड़ी आंत मल में से पानी सोखती है। मल जितना ज़्यादा देर रुकेगा, उतना सूखा और सख्त होगा।",
+"m": "intestine",
+"fx": "warn"
+},
+{
+"show": "Aant ki *lehrein* mal ko aage dhakelti hain",
+"tts": "आंत की दीवारें लहरों की तरह सिकुड़ती हैं और मल को आगे धकेलती हैं। ये लहरें धीमी हों, तो कब्ज़।",
+"m": "intestine"
+},
+{
+"show": "Kabz ko *chhoti baat* mat samjho",
+"tts": "लंबी कब्ज़ से बवासीर, फिशर, पेट फूलना और चिड़चिड़ापन हो सकता है।",
+"m": "bust",
+"fx": "warn",
+"p": {
+"organ": "intestine"
+}
+},
+{
+"show": "Aaj: *8 wajah* + aasaan ilaaj",
+"tts": "आज देखेंगे कब्ज़ की आठ असली वजह, हर वजह का साइंस, और आसान घरेलू प्लान। चलो शुरू करते हैं।",
+"m": "intestine",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 1,
+"of": 8,
+"label": "WAJAH",
+"title": "Khaane mein *fiber kam*",
+"tts": "वजह नंबर एक: खाने में फाइबर कम।"
+},
+{
+"show": "Maida, bread, biscuit, *fast food*",
+"tts": "मैदा, ब्रेड, बिस्किट, पिज़्ज़ा, ये सब फाइबर में बहुत कम हैं।",
+"m": "plate",
+"fx": "x"
+},
+{
+"show": "Fiber = mal ka *volume* aur naram-pan",
+"tts": "फाइबर मल का वज़न बढ़ाता है और उसमें पानी पकड़ कर रखता है, जिससे मल नरम रहता है।",
+"m": "herb",
+"fx": "good",
+"p": {
+"herb": "seeds",
+"color": "#c9a23a"
+}
+},
+{
+"show": "Fiber = aant ke *achchhe bacteria* ka khaana",
+"tts": "और फाइबर आंत के अच्छे बैक्टीरिया का खाना है।",
+"m": "bacteria",
+"fx": "good",
+"p": {
+"color": "#3ddc84"
+}
+},
+{
+"type": "stat",
+"value": 25,
+"suf": "+ g",
+"show": "Roz chahiye lagbhag *25-30 gram* fiber",
+"tts": "बड़ों को रोज़ लगभग पच्चीस से तीस ग्राम फाइबर चाहिए। ज़्यादातर लोग इसका आधा भी नहीं खाते।",
+"m": "plate"
+},
+{
+"show": "Fiber kahan? *Dal, sabzi, phal, saabut anaaj*",
+"tts": "फाइबर कहाँ से? दाल, हरी सब्ज़ी, फल, चोकर वाला आटा, ओट्स, दलिया।",
+"m": "herb",
+"fx": "good",
+"p": {
+"herb": "leaf"
+}
+},
+{
+"show": "Do tarah ka fiber: *ghulne wala*, na ghulne wala",
+"tts": "फाइबर दो तरह का होता है। घुलने वाला, जो जेल बनाता है, जैसे ओट्स और इसबगोल। और न घुलने वाला, जो मल को आगे धकेलता है, जैसे चोकर और सब्ज़ियाँ।",
+"m": "herb",
+"p": {
+"herb": "seeds",
+"color": "#c9a23a"
+}
+},
+{
+"show": "Chhilke wale phal: *seb, amrood* chhilke samet",
+"tts": "सेब, अमरूद, नाशपाती छिलके समेत खाओ। छिलके में ही ज़्यादा फाइबर होता है।",
+"m": "herb",
+"fx": "good",
+"p": {
+"herb": "leaf"
+}
+},
+{
+"show": "Dheere badhao, warna *gas*",
+"tts": "फाइबर एकदम से मत बढ़ाओ, धीरे धीरे बढ़ाओ, वरना गैस और पेट फूलना हो सकता है।",
+"m": "stomach",
+"fx": "warn"
+},
+{
+"type": "chapter",
+"n": 2,
+"of": 8,
+"label": "WAJAH",
+"title": "*Paani* kam peena",
+"tts": "वजह नंबर दो: पानी कम पीना।"
+},
+{
+"show": "Paani kam → aant *aur paani* kheenchti hai",
+"tts": "जब शरीर में पानी कम हो, तो बड़ी आंत मल से और ज़्यादा पानी खींच लेती है।",
+"m": "drop",
+"fx": "warn"
+},
+{
+"show": "Nateeja: *sakht, sookha* mal",
+"tts": "नतीजा: मल सख्त और सूखा, और निकालने में ज़ोर लगाना पड़ता है।",
+"m": "intestine",
+"fx": "x"
+},
+{
+"show": "Fiber badhao toh *paani bhi* badhao",
+"tts": "और ध्यान दो, फाइबर बढ़ाओ तो पानी भी बढ़ाओ। बिना पानी के फाइबर उल्टा कब्ज़ कर सकता है।",
+"m": "glass",
+"fx": "warn",
+"p": {
+"level": 0.4
+}
+},
+{
+"show": "Chai-coffee *paani ki jagah* nahi",
+"tts": "चाय कॉफी को पानी की गिनती में मत डालो।",
+"m": "chai",
+"fx": "x"
+},
+{
+"show": "Sardi mein *pyaas kam*, kabz zyada",
+"tts": "सर्दियों में प्यास कम लगती है, पानी कम पीते हैं, और कब्ज़ बढ़ जाती है।",
+"m": "glass",
+"fx": "warn",
+"p": {
+"level": 0.3
+}
+},
+{
+"show": "Peshaab *halka peela* = paani theek",
+"tts": "आसान टेस्ट: पेशाब हल्का पीला है, तो पानी लगभग ठीक है।",
+"m": "glass",
+"fx": "check",
+"p": {
+"level": 0.8
+}
+},
+{
+"type": "chapter",
+"n": 3,
+"of": 8,
+"label": "WAJAH",
+"title": "Din bhar *baithe* rehna",
+"tts": "वजह नंबर तीन: दिन भर बैठे रहना।"
+},
+{
+"show": "Office, phone, sofa: *8-10 ghante* baithe",
+"tts": "ऑफिस की कुर्सी, फोन, सोफा, दिन में आठ दस घंटे बैठे रहना।",
+"m": "phone",
+"fx": "warn"
+},
+{
+"show": "Body hile toh *aant bhi hilti* hai",
+"tts": "जब शरीर हिलता है, तो आंतों की लहरें भी तेज़ होती हैं।",
+"m": "intestine",
+"fx": "good"
+},
+{
+"show": "Kam chalna = *sust aant*",
+"tts": "कम चलना फिरना, यानी सुस्त आंत।",
+"m": "intestine",
+"fx": "x"
+},
+{
+"show": "Fix: roz *30 minute* walk",
+"tts": "फिक्स: रोज़ तीस मिनट तेज़ चलो। और हर घंटे उठ कर दो तीन मिनट टहलो।",
+"m": "clock",
+"fx": "good"
+},
+{
+"show": "Yoga: *pawanmuktasana*, malasana",
+"tts": "योग में पवनमुक्तासन और मलासन पेट के लिए अच्छे माने जाते हैं। कुछ मिनट रोज़ करो।",
+"m": "joint",
+"fx": "good"
+},
+{
+"show": "Khaane ke baad *10 min* tehlo",
+"tts": "खाने के बाद दस मिनट टहलना पाचन के लिए भी अच्छा है।",
+"m": "clock",
+"fx": "check"
+},
+{
+"type": "chapter",
+"n": 4,
+"of": 8,
+"label": "WAJAH",
+"title": "*Pressure rokna*",
+"tts": "वजह नंबर चार: पेट का प्रेशर रोकना।"
+},
+{
+"show": "Office mein, safar mein: *baad mein jaunga*",
+"tts": "ऑफिस में, सफर में, बाहर के टॉयलेट से बचने के लिए, बाद में जाऊँगा।",
+"m": "clock",
+"fx": "warn"
+},
+{
+"show": "Roko toh mal *wapas upar* aur sookhta",
+"tts": "प्रेशर रोकने से मल आंत में और देर रुकता है, और पानी सूखता जाता है।",
+"m": "intestine",
+"fx": "x"
+},
+{
+"show": "Baar baar roko → signal *kamzor*",
+"tts": "बार बार रोकने से शरीर का सिग्नल भी कमज़ोर हो जाता है।",
+"m": "nerve",
+"fx": "warn"
+},
+{
+"show": "Fix: *roz ek hi time*",
+"tts": "फिक्स: रोज़ एक ही समय पर, खासकर सुबह नाश्ते के बाद, टॉयलेट जाने की आदत डालो।",
+"m": "clock",
+"fx": "good"
+},
+{
+"show": "Ise *gastrocolic reflex* kehte hain",
+"tts": "इसे गैस्ट्रोकोलिक रिफ्लेक्स कहते हैं। पेट में खाना जाते ही बड़ी आंत को आगे बढ़ने का सिग्नल मिलता है।",
+"m": "stomach",
+"fx": "good"
+},
+{
+"show": "5-10 minute baitho, *zabardasti* nahi",
+"tts": "पाँच दस मिनट बैठो। ना हो तो ज़बरदस्ती ज़ोर मत लगाओ, बाद में फिर कोशिश करो।",
+"m": "clock",
+"fx": "check"
+},
+{
+"show": "Nashte ke baad aant *sabse active*",
+"tts": "खाने के बाद आंतें अपने आप ज़्यादा एक्टिव होती हैं। इसका फायदा उठाओ।",
+"m": "intestine",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 5,
+"of": 8,
+"label": "WAJAH",
+"title": "Bigdi *neend aur routine*",
+"tts": "वजह नंबर पाँच: बिगड़ी नींद और रूटीन।"
+},
+{
+"show": "Raat ko late, *subah jaldi* bhaagna",
+"tts": "रात को देर से सोना, सुबह जल्दी भागना, टॉयलेट के लिए टाइम ही नहीं।",
+"m": "bed",
+"fx": "night"
+},
+{
+"show": "Aant ki bhi *body clock* hoti hai",
+"tts": "आंतों की भी अपनी घड़ी होती है। रोज़ समय बदलेगा, तो आंत भी कंफ्यूज़।",
+"m": "clock",
+"fx": "warn"
+},
+{
+"show": "Safar mein kabz? *Yahi wajah*",
+"tts": "इसीलिए सफर में कई लोगों को कब्ज़ हो जाता है।",
+"m": "clock"
+},
+{
+"show": "Raat ka *heavy, late* dinner bhi wajah",
+"tts": "रात को देर से और भारी खाना भी पाचन धीमा करता है।",
+"m": "plate",
+"fx": "x"
+},
+{
+"show": "Dinner sone se *2-3 ghante* pehle",
+"tts": "डिनर सोने से दो तीन घंटे पहले, और हल्का।",
+"m": "clock",
+"fx": "good"
+},
+{
+"show": "Fix: sone, khaane ka *fixed time*",
+"tts": "फिक्स: सोने, उठने और खाने का समय फिक्स रखो।",
+"m": "bed",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 6,
+"of": 8,
+"label": "WAJAH",
+"title": "Kuch *dawaiyan*",
+"tts": "वजह नंबर छह: कुछ दवाइयाँ।"
+},
+{
+"show": "Kuch dawaiyon ka side effect: *kabz*",
+"tts": "कुछ दवाइयों का साइड इफेक्ट कब्ज़ होता है।",
+"m": "pill",
+"fx": "warn"
+},
+{
+"show": "Jaise *iron*, kuch dard ki dawai, kuch antacid",
+"tts": "जैसे आयरन की गोली, कुछ दर्द की तेज़ दवाइयाँ, कुछ एसिडिटी की दवाइयाँ, और कुछ बीपी की दवाइयाँ।",
+"m": "pill",
+"fx": "warn"
+},
+{
+"show": "Dawai *khud se band* mat karo",
+"tts": "लेकिन दवाई खुद से बंद मत करो। डॉक्टर को बताओ, वो विकल्प दे सकते हैं।",
+"m": "pill",
+"fx": "check"
+},
+{
+"show": "Iron le rahe ho? *Fiber aur paani* badhao",
+"tts": "अगर आयरन की गोली ले रहे हो, तो फाइबर और पानी ज़रूर बढ़ाओ, और डॉक्टर को बताओ।",
+"m": "drop",
+"fx": "check"
+},
+{
+"show": "Laxative ki *aadat* mat daalo",
+"tts": "और रोज़ खुद से जुलाब की गोली लेने की आदत मत डालो। डॉक्टर की सलाह से ही।",
+"m": "pill",
+"fx": "x",
+"tag": "DHYAAN DO"
+},
+{
+"type": "chapter",
+"n": 7,
+"of": 8,
+"label": "WAJAH",
+"title": "*Stress* aur jaldbaazi",
+"tts": "वजह नंबर सात: स्ट्रेस और जल्दबाज़ी।"
+},
+{
+"show": "Pet aur dimaag *jude* hue hain",
+"tts": "पेट और दिमाग नसों से जुड़े हुए हैं। इसे गट ब्रेन कनेक्शन कहते हैं।",
+"m": "brain",
+"tag": "GUT-BRAIN"
+},
+{
+"show": "Tension → aant ki lehrein *gadbad*",
+"tts": "टेंशन में आंतों की लहरें गड़बड़ हो जाती हैं। किसी को कब्ज़, किसी को दस्त।",
+"m": "nerve",
+"fx": "warn"
+},
+{
+"show": "Toilet mein *phone*? Galti",
+"tts": "और टॉयलेट में फोन ले कर बैठना? इससे ध्यान भटकता है, और देर तक ज़ोर लगाने की आदत पड़ती है।",
+"m": "phone",
+"fx": "x"
+},
+{
+"show": "Zor lagana → *bawaseer, fissure* ka khatra",
+"tts": "ज़्यादा ज़ोर लगाने से बवासीर और फिशर का खतरा बढ़ता है। इसमें खून या दर्द हो सकता है।",
+"m": "drop",
+"fx": "warn",
+"p": {
+"color": "#d62839"
+}
+},
+{
+"show": "Roz *10 minute* shaanti: walk, saans, dhyaan",
+"tts": "रोज़ दस मिनट शांति: टहलना, गहरी साँस, या ध्यान। ये पेट को भी आराम देता है।",
+"m": "brain",
+"fx": "good"
+},
+{
+"show": "Fix: *gehri saans*, aaraam se",
+"tts": "फिक्स: टॉयलेट में आराम से बैठो, गहरी साँस लो, ज़ोर मत लगाओ।",
+"m": "lungs",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 8,
+"of": 8,
+"label": "WAJAH",
+"title": "Galat *posture* aur chhupi bimari",
+"tts": "वजह नंबर आठ: गलत पोस्चर, और कभी कभी कोई छुपी बीमारी।"
+},
+{
+"show": "Western toilet mein *aant mudi* rehti hai",
+"tts": "सीधा बैठने पर आंत का आखिरी हिस्सा थोड़ा मुड़ा रहता है, जिससे मल निकलने में दिक्कत।",
+"m": "bone",
+"fx": "warn"
+},
+{
+"show": "Fix: pairon ke neeche *chhota stool*",
+"tts": "फिक्स: पैरों के नीचे छोटा स्टूल रखो, घुटने थोड़े ऊपर। इंडियन पोज़िशन जैसा।",
+"m": "bone",
+"fx": "good"
+},
+{
+"show": "Thyroid kam, *sugar*, kam activity",
+"tts": "थायरॉइड कम होना, डायबिटीज़, और कुछ और बीमारियाँ भी कब्ज़ कर सकती हैं।",
+"m": "hormone",
+"fx": "warn",
+"p": {
+"color": "#3fb2ff"
+}
+},
+{
+"show": "*Dahi, chaach*: achchhe bacteria",
+"tts": "दही और छाछ में अच्छे बैक्टीरिया होते हैं, जो कई लोगों में पाचन में मदद करते हैं।",
+"m": "bacteria",
+"fx": "good",
+"p": {
+"color": "#3ddc84"
+}
+},
+{
+"show": "Thyroid ka *test* sasta aur aasaan",
+"tts": "लंबी कब्ज़ के साथ थकान और वज़न बढ़ना हो, तो थायरॉइड टेस्ट करवाना आसान है।",
+"m": "hormone",
+"fx": "check",
+"p": {
+"color": "#3fb2ff"
+}
+},
+{
+"show": "Mal mein *khoon*, wazan girna = turant doctor",
+"tts": "अगर मल में खून आए, बिना वजह वज़न गिरे, या पचास के बाद अचानक आदत बदले, तो तुरंत डॉक्टर को दिखाओ।",
+"m": "drop",
+"fx": "warn",
+"tag": "RED FLAG",
+"p": {
+"color": "#d62839"
+}
+},
+{
+"type": "chapter",
+"n": 9,
+"of": 9,
+"label": "PLAN",
+"title": "Kabz ka *plan*: aaj se",
+"tts": "अब बात करते हैं प्लान की।"
+},
+{
+"type": "list",
+"show": "Subah ka *routine*",
+"items": [
+"Uthte hi *1-2 glass* gunguna paani",
+"*Nashte* ke baad toilet ka fixed time",
+"Pairon ke neeche *stool*"
+],
+"tts": "सुबह का रूटीन: उठते ही एक दो गिलास गुनगुना पानी, नाश्ते के बाद टॉयलेट का फिक्स टाइम, और पैरों के नीचे स्टूल।",
+"m": "glass"
+},
+{
+"type": "list",
+"show": "Thali mein *fiber*",
+"items": [
+"*Dal, sabzi, salad* har meal mein",
+"Roz *2 phal*: papita, amrood, nashpati",
+"Atta *chokar wala*, maida kam"
+],
+"tts": "थाली में फाइबर: हर खाने में दाल, सब्ज़ी, सलाद। रोज़ दो फल, जैसे पपीता, अमरूद, नाशपाती। आटा चोकर वाला, मैदा कम।",
+"m": "plate"
+},
+{
+"show": "*Bhige hue anjeer* ya kishmish",
+"tts": "रात को दो तीन अंजीर या थोड़ी किशमिश भिगो दो, सुबह खाओ।",
+"m": "herb",
+"fx": "good",
+"p": {
+"herb": "seeds",
+"color": "#8b5a2b"
+}
+},
+{
+"type": "stat",
+"value": 8,
+"suf": " glass",
+"show": "Roz *8-10 glass* paani",
+"tts": "रोज़ आठ से दस गिलास पानी। गर्मी में और ज़्यादा।",
+"m": "glass"
+},
+{
+"type": "list",
+"show": "Aur *3 aadatein*",
+"items": [
+"Roz *30 min* walk",
+"*7 ghante* neend, fixed time",
+"Toilet mein *phone nahi*"
+],
+"tts": "और तीन आदतें: रोज़ तीस मिनट वॉक, सात घंटे की नींद फिक्स टाइम पर, और टॉयलेट में फोन नहीं।",
+"m": "dumbbell"
+},
+{
+"show": "Ayurveda: *isabgol* aur *triphala*",
+"tts": "आयुर्वेद में इसबगोल की भूसी और त्रिफला कब्ज़ के लिए जाने जाते हैं। इसबगोल पर अच्छी रिसर्च भी है।",
+"m": "herb",
+"tag": "AYURVEDA",
+"p": {
+"herb": "powder",
+"color": "#c9a23a"
+}
+},
+{
+"show": "Isabgol ke saath *khoob paani*",
+"tts": "इसबगोल हमेशा पूरे गिलास पानी के साथ लो, वरना उल्टा अटक सकता है।",
+"m": "glass",
+"fx": "warn",
+"p": {
+"level": 0.9
+}
+},
+{
+"show": "Koi bhi churan *doctor ki salah* se",
+"tts": "कोई भी चूरन या जड़ी बूटी लंबे समय तक लेनी हो, तो डॉक्टर की सलाह से। प्रेग्नेंसी में भी पूछ कर।",
+"m": "pill",
+"fx": "warn"
+},
+{
+"show": "Bachchon aur bujurgon mein *jaldi* dikhao",
+"tts": "बच्चों और बुज़ुर्गों में कब्ज़ लंबी चले, तो जल्दी डॉक्टर को दिखाओ।",
+"m": "bust",
+"fx": "check",
+"p": {
+"organ": "intestine"
+}
+},
+{
+"show": "Badlaav dikhne mein *1-2 hafte*",
+"tts": "ये बदलाव दिखने में एक दो हफ्ते लगते हैं। धैर्य रखो, और रोज़ करो।",
+"m": "clock"
+},
+{
+"show": "Pet saaf = *din saaf*",
+"tts": "याद रखो, आंत खुश, तो तुम खुश।",
+"m": "intestine",
+"fx": "good"
+},
+{
+"type": "comments",
+"show": "Tumhare liye *kya kaam* karta hai?",
+"lines": [
+"Garam paani 💧",
+"Papita 🍈",
+"Isabgol!"
+],
+"tts": "तुम्हारे लिए कब्ज़ में क्या काम करता है? कमेंट में बताओ, दूसरों की भी मदद होगी।",
+"m": "intestine"
+},
+{
+"type": "follow",
+"show": "Aisi aur *science + ayurveda* videos",
+"tts": "वीडियो काम का लगा तो लाइक करो, शेयर करो, और ऐसी और वीडियो के लिए लियोवेदा को फॉलो करो। मिलते हैं अगली वीडियो में।"
+}
+]
+}
