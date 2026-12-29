@@ -1,0 +1,18 @@
+{"id":"day71_haldi_doodh","day":71,"format":"short","rate":"+12%","beats":[
+ {"show":"*Haldi wala doodh*: dawai ya bas dadi ka nuskha?","tts":"हल्दी वाला दूध, सच में दवाई है? या बस दादी का नुस्खा?","m":"glass","p":{"color":"#f2b632","level":0.8},"tag":"SACH YA MYTH?"},
+ {"show":"Haldi ka asli hero: *curcumin*","tts":"हल्दी का असली हीरो है करक्यूमिन।","m":"herb","p":{"herb":"powder","color":"#e8a317"}},
+ {"show":"Lab mein: *sujan* kam karne wale gun","tts":"लैब की रिसर्च में करक्यूमिन में सूजन कम करने वाले गुण दिखे हैं।","m":"cells","p":{"color":"#e8a317"},"fx":"good"},
+ {"show":"Problem: body ise *bahut kam* sokhti hai","tts":"लेकिन एक प्रॉब्लम है। शरीर करक्यूमिन को बहुत कम सोख पाता है।","m":"intestine","fx":"x"},
+ {"show":"Hack 1: *kaali mirch*","tts":"पहला हैक: एक चुटकी काली मिर्च। इसका पिपेरिन करक्यूमिन को ज़्यादा सोखने में मदद करता है।","m":"herb","p":{"herb":"seeds","color":"#2b2b2b"},"fx":"good","tag":"HACK"},
+ {"show":"Hack 2: *doodh ki chiknai*","tts":"दूसरा हैक: करक्यूमिन चिकनाई में घुलता है, इसलिए दूध के साथ लेना समझदारी है।","m":"drop","p":{"color":"#ffffff"},"fx":"good"},
+ {"show":"Raat ko garam doodh: *sukoon*","tts":"और रात को गुनगुना दूध कई लोगों को सुकून देता है।","m":"bed","fx":"night"},
+ {"show":"Ab *myth* suno","tts":"अब मिथ सुनो।","m":"glass","p":{"color":"#f2b632","level":0.8},"fx":"warn","tag":"MYTH"},
+ {"show":"Har bimari ka *ilaaj nahi*","tts":"ये हर बीमारी का इलाज नहीं है, और दवाई की जगह नहीं ले सकता।","m":"pill","fx":"x"},
+ {"show":"Zyada haldi = *pet mein jalan*","tts":"ज़्यादा हल्दी डालने से पेट में जलन या एसिडिटी हो सकती है।","m":"stomach","fx":"warn"},
+ {"show":"Pathri ya *khoon patla* karne ki dawai? Dhyaan!","tts":"पथरी है, या खून पतला करने की दवाई लेते हो, तो डॉक्टर से पूछ कर ही लो।","m":"kidney","fx":"warn","tag":"DHYAAN DO"},
+ {"type":"list","show":"Leoveda *Recipe*","items":["1 cup doodh + *aadha chammach* haldi","*Chutki* bhar kaali mirch","Cheeni nahi, chahe toh *thoda gud*"],"tts":"रेसिपी: एक कप दूध, आधा चम्मच हल्दी, चुटकी भर काली मिर्च। चीनी नहीं, चाहो तो थोड़ा गुड़।","m":"glass","p":{"color":"#f2b632","level":0.8}},
+ {"show":"Ayurveda: *haridra*, sadiyon purana nuskha","tts":"आयुर्वेद में हल्दी को हरिद्रा कहते हैं, और ये सदियों से इस्तेमाल हो रही है।","m":"herb","p":{"herb":"roots","color":"#e8a317"},"tag":"AYURVEDA"},
+ {"show":"Supplement capsule? *Doctor ki salah* se","tts":"करक्यूमिन के कैप्सूल लेने हों, तो डॉक्टर की सलाह से ही लो।","m":"pill","fx":"warn"},
+ {"type":"comments","show":"Tumhare ghar mein *haldi doodh* kab milta hai?","lines":["Chot lagne par 😅","Sardi mein ☕","Roz raat ko!"],"tts":"तुम्हारे घर में हल्दी वाला दूध कब मिलता है? कमेंट करो।","m":"glass","p":{"color":"#f2b632","level":0.8}},
+ {"type":"follow","show":"Aisi aur *sach wali* health tips","tts":"ऐसी और हेल्थ टिप्स के लिए लियोवेदा को फॉलो करो।"}
+]}

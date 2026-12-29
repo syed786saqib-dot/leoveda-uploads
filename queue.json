@@ -221,6 +221,19 @@
     "youtube": "b-du2NyKnmk"
    },
    "media_removed": true
+  },
+  {
+   "day": 71,
+   "folder": "queue/day71",
+   "kind": "short",
+   "status": "pending",
+   "platforms": [
+    "youtube",
+    "instagram"
+   ],
+   "posted_on": null,
+   "done": {},
+   "media_removed": false
   }
  ]
 }
