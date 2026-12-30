@@ -8,7 +8,7 @@ Posts to YouTube Shorts + Instagram Reels (@leoveda_official only).
 - [x] Day 67: Raat Ko Bhige Badaam: Sach Kya Hai?
 - [x] Day 69: Khaali Pet Garam Paani: Fayda Ya Myth?
 - [x] Day 71: Haldi Wala Doodh: Science Kya Kehta Hai?
-- [ ] Aankhon Ke Neeche Kaale Ghere Kyun?
+- [x] Day 73: Aankhon Ke Neeche Kaale Ghere Kyun?
 - [ ] Baar Baar Sardi-Zukaam: Immunity Kamzor Ke 5 Signs
 - [ ] Zyada Namak Ke 5 Chhupe Nuksaan
 - [ ] Ek Hafte Cheeni Chhodo Toh Body Mein Kya Hota Hai

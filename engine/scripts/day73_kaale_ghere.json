@@ -1,0 +1,120 @@
+{
+"id": "day73_kaale_ghere",
+"day": 73,
+"format": "short",
+"rate": "+12%",
+"beats": [
+{
+"show": "Aankhon ke neeche *kaale ghere*: sirf neend ki kami?",
+"tts": "आँखों के नीचे काले घेरे, क्या सिर्फ नींद की कमी है? नहीं।",
+"m": "eye",
+"fx": "warn",
+"tag": "5 WAJAH"
+},
+{
+"show": "Aankh ke neeche skin *sabse patli*",
+"tts": "आँख के नीचे की त्वचा सबसे पतली होती है।",
+"m": "eye"
+},
+{
+"show": "Isliye neeche ki *nasein* jhalakti hain",
+"tts": "इसलिए नीचे की नसें झलकती हैं, और रंग गहरा दिखता है।",
+"m": "nerve",
+"fx": "warn"
+},
+{
+"show": "Wajah 1: *neend* kam",
+"tts": "वजह एक: नींद कम। चेहरा पीला पड़ता है और घेरे ज़्यादा दिखते हैं।",
+"m": "bed",
+"fx": "night"
+},
+{
+"show": "Wajah 2: *screen* aur aankh ragadna",
+"tts": "वजह दो: घंटों स्क्रीन, और आँखें रगड़ना।",
+"m": "phone",
+"fx": "x"
+},
+{
+"show": "Wajah 3: *paani kam*, namak zyada",
+"tts": "वजह तीन: पानी कम और नमक ज़्यादा। आँखों के नीचे सूजन और परछाईं।",
+"m": "salt",
+"fx": "warn"
+},
+{
+"show": "Wajah 4: *allergy*, naak band",
+"tts": "वजह चार: एलर्जी और बंद नाक।",
+"m": "lungs",
+"fx": "warn"
+},
+{
+"show": "Wajah 5: *khoon ki kami*, genes",
+"tts": "वजह पाँच: खून की कमी, यानी आयरन कम। और कुछ लोगों में ये खानदानी होता है।",
+"m": "cells",
+"p": {
+"color": "#d62839"
+},
+"fx": "warn",
+"tag": "ANEMIA?"
+},
+{
+"type": "list",
+"show": "Leoveda *Fix*",
+"items": [
+"Roz *7-8 ghante* neend",
+"*Thandi* chammach ya gila kapda 5 min",
+"Screen se har 20 min *break*"
+],
+"tts": "फिक्स: सात आठ घंटे नींद, ठंडी चम्मच पाँच मिनट, और स्क्रीन से हर बीस मिनट ब्रेक।",
+"m": "eye"
+},
+{
+"type": "list",
+"show": "Aur *3 aadatein*",
+"items": [
+"*8-10 glass* paani, namak kam",
+"Dhoop mein *chashma*, sunscreen",
+"Aankh *ragadna band*"
+],
+"tts": "और: पानी ज़्यादा, नमक कम, धूप में चश्मा, और आँखें रगड़ना बंद।",
+"m": "glass",
+"p": {
+"color": "#7cc8ff",
+"level": 0.8
+}
+},
+{
+"show": "Ayurveda: *kheera, aloe vera*",
+"tts": "आयुर्वेद में खीरे के टुकड़े और एलोवेरा जेल ठंडक के लिए इस्तेमाल होते हैं।",
+"m": "herb",
+"p": {
+"herb": "leaf"
+},
+"tag": "AYURVEDA"
+},
+{
+"show": "Thakaan + kamzori? *Khoon ki jaanch*",
+"tts": "घेरों के साथ थकान और कमज़ोरी हो, तो खून की जाँच करवाओ। आयरन की गोली डॉक्टर की सलाह से ही।",
+"m": "drop",
+"p": {
+"color": "#d62839"
+},
+"fx": "check"
+},
+{
+"type": "comments",
+"show": "Tumhare ghere ki *wajah* kya lagti hai?",
+"lines": [
+"Neend kam 😴",
+"Phone 📱",
+"Khaandani!"
+],
+"tts": "तुम्हें अपने घेरों की वजह क्या लगती है? कमेंट करो।",
+"m": "eye"
+},
+{
+"type": "follow",
+"show": "Aisi aur *sach wali* health tips",
+"tts": "ऐसी और हेल्थ टिप्स के लिए लियोवेदा को फॉलो करो।"
+}
+]
+}
