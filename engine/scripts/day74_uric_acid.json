@@ -1,0 +1,573 @@
+{
+"id": "day74_uric_acid",
+"day": 74,
+"format": "long",
+"disclaimer": "Sirf jaankaari ke liye. Jaanch aur ilaaj ke liye doctor se milein. Dawai khud se band na karein.",
+"beats": [
+{
+"show": "Pair ke angoothe mein *raat ko tez dard*?",
+"tts": "रात को अचानक पैर के अंगूठे में तेज़ दर्द, सूजन, लाली? ये यूरिक एसिड हो सकता है।",
+"m": "joint",
+"fx": "warn",
+"tag": "URIC ACID"
+},
+{
+"show": "Uric acid kya hai? *Purine* ka kachra",
+"tts": "यूरिक एसिड शरीर का कचरा है। ये प्यूरिन नाम की चीज़ टूटने से बनता है, जो हमारे सेल्स और कुछ खानों में होती है।",
+"m": "cells",
+"p": {
+"color": "#e8a317"
+}
+},
+{
+"show": "Normally *kidney* ise peshaab se nikalti hai",
+"tts": "आम तौर पर किडनी इसे पेशाब के रास्ते बाहर निकाल देती है।",
+"m": "kidney",
+"fx": "good"
+},
+{
+"type": "stat",
+"value": 7,
+"suf": " mg/dL",
+"show": "Mardon mein lagbhag *7 mg/dL* se upar = high",
+"tts": "मर्दों में लगभग सात मिलीग्राम प्रति डेसीलीटर से ऊपर को आम तौर पर हाई माना जाता है। औरतों में थोड़ा कम।",
+"m": "drop",
+"tag": "LAB",
+"p": {
+"color": "#e8a317"
+}
+},
+{
+"show": "Zyada ho toh *sui jaise crystal*",
+"tts": "जब ये ज़्यादा हो जाता है, तो जोड़ों में सुई जैसे क्रिस्टल बनने लगते हैं।",
+"m": "joint",
+"fx": "x"
+},
+{
+"show": "Isse hota hai *gout* ka attack",
+"tts": "इसे गाउट कहते हैं। सबसे ज़्यादा पैर का अंगूठा, फिर टखना, घुटना।",
+"m": "bone",
+"fx": "warn"
+},
+{
+"show": "Aur kidney mein *pathri*",
+"tts": "और यही यूरिक एसिड किडनी में पथरी भी बना सकता है।",
+"m": "kidney",
+"fx": "warn"
+},
+{
+"show": "Aksar *bina lakshan* badhta hai",
+"tts": "ज़्यादातर लोगों में ये सालों तक बिना किसी लक्षण के बढ़ता रहता है।",
+"m": "clock"
+},
+{
+"show": "Mardon mein *zyada*, auraton mein menopause ke baad",
+"tts": "ये मर्दों में ज़्यादा होता है। औरतों में अक्सर मेनोपॉज़ के बाद बढ़ता है, क्योंकि उससे पहले हार्मोन थोड़ी सुरक्षा देते हैं।",
+"m": "hormone",
+"p": {
+"color": "#3fb2ff"
+}
+},
+{
+"show": "Aaj: *8 wajah* + aasaan plan",
+"tts": "आज देखेंगे यूरिक एसिड बढ़ने की आठ असली वजह, और इसे कंट्रोल करने का आसान प्लान। चलो शुरू करते हैं।",
+"m": "joint",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 1,
+"of": 8,
+"label": "WAJAH",
+"title": "*Red meat* aur organ meat",
+"tts": "वजह नंबर एक: रेड मीट और कलेजी जैसा ऑर्गन मीट।"
+},
+{
+"show": "Mutton, *kaleji, gurda*: purine se bhare",
+"tts": "मटन, कलेजी, गुर्दा, भेजा, इनमें प्यूरिन बहुत ज़्यादा होता है।",
+"m": "plate",
+"fx": "warn"
+},
+{
+"show": "Kuch *seafood* bhi: jhinga, sardine",
+"tts": "कुछ सी फूड भी, जैसे झींगा, सार्डीन, और कुछ मछलियाँ।",
+"m": "plate",
+"fx": "warn"
+},
+{
+"show": "Zyada purine → *zyada uric acid*",
+"tts": "जितना ज़्यादा प्यूरिन, उतना ज़्यादा यूरिक एसिड बनेगा।",
+"m": "cells",
+"fx": "x",
+"p": {
+"color": "#e8a317"
+}
+},
+{
+"show": "Dal aur sabzi? *Ghabrao mat*",
+"tts": "और दाल, पालक, मशरूम? घबराओ मत। रिसर्च में पौधों वाले प्यूरिन का खतरा मीट से काफी कम दिखा है।",
+"m": "herb",
+"fx": "good",
+"p": {
+"herb": "seeds",
+"color": "#c9a23a"
+}
+},
+{
+"show": "*Yeast* aur gravy cube bhi purine wale",
+"tts": "खमीर वाली चीज़ें और कुछ बाज़ार के ग्रेवी क्यूब में भी प्यूरिन ज़्यादा होता है।",
+"m": "plate",
+"fx": "warn"
+},
+{
+"show": "Protein chahiye? *Doodh, dahi, paneer, dal*",
+"tts": "प्रोटीन चाहिए तो दूध, दही, पनीर, अंडा और दाल अच्छे विकल्प हैं।",
+"m": "plate",
+"fx": "good"
+},
+{
+"show": "Fix: meat *kam*, hafte mein 1-2 baar",
+"tts": "फिक्स: रेड मीट और कलेजी कम करो। खाओ तो हफ्ते में एक दो बार, थोड़ा।",
+"m": "plate",
+"fx": "check"
+},
+{
+"type": "chapter",
+"n": 2,
+"of": 8,
+"label": "WAJAH",
+"title": "*Sharab*, khaas kar beer",
+"tts": "वजह नंबर दो: शराब, खास कर बियर।"
+},
+{
+"show": "Beer mein khud *purine* hota hai",
+"tts": "बियर में खुद प्यूरिन होता है।",
+"m": "glass",
+"fx": "warn",
+"p": {
+"color": "#e8a317",
+"level": 0.8
+}
+},
+{
+"show": "Sharab kidney ko uric acid *nikalne se rokti* hai",
+"tts": "और शराब किडनी को यूरिक एसिड बाहर निकालने से रोकती है। डबल नुकसान।",
+"m": "kidney",
+"fx": "x"
+},
+{
+"show": "Party ke *agle din* attack? Yahi wajah",
+"tts": "इसीलिए कई लोगों को पार्टी के अगले दिन गाउट का अटैक आता है।",
+"m": "joint",
+"fx": "warn"
+},
+{
+"show": "Sharab se *paani ki kami* bhi",
+"tts": "और शराब शरीर में पानी की कमी करती है, जिससे यूरिक एसिड और गाढ़ा होता है।",
+"m": "drop",
+"fx": "warn"
+},
+{
+"show": "Fix: sharab *band ya bahut kam*",
+"tts": "फिक्स: शराब बंद, या बहुत कम। गाउट है तो बियर से खास दूरी।",
+"m": "glass",
+"fx": "check",
+"p": {
+"color": "#7cc8ff",
+"level": 0.8
+}
+},
+{
+"type": "chapter",
+"n": 3,
+"of": 8,
+"label": "WAJAH",
+"title": "*Cold drink* aur meethe juice",
+"tts": "वजह नंबर तीन: कोल्ड ड्रिंक और मीठे पैकेट जूस।"
+},
+{
+"show": "Inme *fructose* wali cheeni",
+"tts": "इनमें फ्रुक्टोज़ वाली चीनी होती है।",
+"m": "sugar",
+"fx": "warn"
+},
+{
+"show": "Fructose liver mein *uric acid banata* hai",
+"tts": "फ्रुक्टोज़ लिवर में टूटते समय सीधे यूरिक एसिड बनाता है।",
+"m": "liver",
+"fx": "x"
+},
+{
+"show": "Roz ek cold drink = *khatra badhta*",
+"tts": "बड़ी स्टडी में रोज़ मीठी ड्रिंक पीने वालों में गाउट का खतरा ज़्यादा मिला।",
+"m": "sugar",
+"fx": "warn",
+"tag": "RESEARCH"
+},
+{
+"show": "Shahad, *corn syrup* wali cheezein bhi",
+"tts": "शहद और कॉर्न सिरप वाली मीठी चीज़ों में भी फ्रुक्टोज़ होता है। ये भी कम।",
+"m": "sugar",
+"fx": "x"
+},
+{
+"show": "Chai mein bhi cheeni *kam* karo",
+"tts": "और चाय में चीनी भी धीरे धीरे कम करो।",
+"m": "chai",
+"fx": "check"
+},
+{
+"show": "Saabut phal *theek*, juice nahi",
+"tts": "पूरे फल ठीक हैं, उनमें फाइबर है। लेकिन पैकेट जूस और कोल्ड ड्रिंक नहीं।",
+"m": "herb",
+"fx": "good",
+"p": {
+"herb": "leaf"
+}
+},
+{
+"type": "chapter",
+"n": 4,
+"of": 8,
+"label": "WAJAH",
+"title": "*Paani* kam peena",
+"tts": "वजह नंबर चार: पानी कम पीना।"
+},
+{
+"show": "Paani kam → peshaab kam → uric acid *andar*",
+"tts": "पानी कम, तो पेशाब कम, और यूरिक एसिड शरीर के अंदर ही रुका रहता है।",
+"m": "drop",
+"fx": "warn"
+},
+{
+"show": "Gaadha khoon = *crystal* jaldi",
+"tts": "और खून में यूरिक एसिड गाढ़ा हो, तो क्रिस्टल जल्दी बनते हैं।",
+"m": "joint",
+"fx": "x"
+},
+{
+"show": "Pathri ka khatra bhi *badhta*",
+"tts": "किडनी में पथरी का खतरा भी बढ़ता है।",
+"m": "kidney",
+"fx": "warn"
+},
+{
+"show": "Garmi, gym, paseena: *aur paani*",
+"tts": "गर्मी में, जिम के बाद, या ज़्यादा पसीने में और पानी पियो।",
+"m": "drop",
+"fx": "good"
+},
+{
+"show": "Nimbu paani: *vitamin C* bhi",
+"tts": "बिना चीनी का नींबू पानी भी अच्छा है। कुछ रिसर्च में विटामिन सी यूरिक एसिड थोड़ा कम करता दिखा है।",
+"m": "glass",
+"fx": "good",
+"p": {
+"color": "#f2e14c",
+"level": 0.8
+}
+},
+{
+"show": "Fix: *8-10 glass*, peshaab halka peela",
+"tts": "फिक्स: दिन में आठ दस गिलास पानी। पेशाब हल्का पीला रहे। किडनी या दिल की बीमारी हो तो डॉक्टर से पूछो।",
+"m": "glass",
+"fx": "check",
+"p": {
+"level": 0.9
+}
+},
+{
+"type": "chapter",
+"n": 5,
+"of": 8,
+"label": "WAJAH",
+"title": "Zyada *wazan*, pet ki charbi",
+"tts": "वजह नंबर पाँच: ज़्यादा वज़न और पेट की चर्बी।"
+},
+{
+"show": "Charbi zyada → *uric acid zyada* banta",
+"tts": "ज़्यादा चर्बी वाले शरीर में यूरिक एसिड ज़्यादा बनता है।",
+"m": "fat",
+"fx": "warn"
+},
+{
+"show": "Insulin resistance → kidney *kam nikalti*",
+"tts": "और इंसुलिन रेज़िस्टेंस में किडनी यूरिक एसिड कम बाहर निकालती है।",
+"m": "hormone",
+"fx": "x",
+"p": {
+"color": "#3fb2ff"
+}
+},
+{
+"show": "Uric acid, BP, sugar: *ek hi parivaar*",
+"tts": "इसीलिए यूरिक एसिड, बीपी, शुगर, और पेट की चर्बी अक्सर साथ साथ आते हैं।",
+"m": "waist",
+"fx": "warn",
+"p": {
+"big": true
+}
+},
+{
+"show": "Kamar *badi* = risk bada",
+"tts": "कमर का साइज़ बढ़ना एक बड़ा संकेत है। मर्दों में नब्बे सेंटीमीटर से ज़्यादा पर ध्यान दो।",
+"m": "waist",
+"fx": "warn"
+},
+{
+"show": "Fix: wazan *dheere* kam karo",
+"tts": "फिक्स: वज़न धीरे धीरे कम करो। महीने में दो तीन किलो काफी है।",
+"m": "scale",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 6,
+"of": 8,
+"label": "WAJAH",
+"title": "*Crash diet* aur bhookha rehna",
+"tts": "वजह नंबर छह: क्रैश डाइट और लंबा भूखा रहना।"
+},
+{
+"show": "Ek dum bhookha → body *khud ko todti* hai",
+"tts": "एकदम भूखे रहने से शरीर अपने ही टिशू तोड़ता है, और प्यूरिन निकलता है।",
+"m": "cells",
+"fx": "warn",
+"p": {
+"color": "#e8a317"
+}
+},
+{
+"show": "Saath mein *ketones* uric acid rokte",
+"tts": "साथ में भूख से बनने वाले कीटोन्स किडनी को यूरिक एसिड निकालने से रोकते हैं।",
+"m": "kidney",
+"fx": "x"
+},
+{
+"show": "Isliye *tez diet* mein attack",
+"tts": "इसीलिए बहुत तेज़ डाइटिंग के दौरान गाउट का अटैक आ सकता है।",
+"m": "joint",
+"fx": "warn"
+},
+{
+"show": "Lamba *upvaas*? Paani zaroor",
+"tts": "लंबा उपवास रखते हो, तो पानी ज़रूर पियो, और गाउट हो तो डॉक्टर से पूछो।",
+"m": "glass",
+"fx": "check",
+"p": {
+"level": 0.8
+}
+},
+{
+"show": "Bahut zyada *protein powder* bhi nahi",
+"tts": "और बहुत ज़्यादा प्रोटीन पाउडर या हाई प्रोटीन डाइट भी डॉक्टर की सलाह से।",
+"m": "pill",
+"fx": "warn"
+},
+{
+"show": "Fix: *santulit* khaana, dheere badlaav",
+"tts": "फिक्स: संतुलित खाना, और धीरे धीरे बदलाव।",
+"m": "plate",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 7,
+"of": 8,
+"label": "WAJAH",
+"title": "Kuch *dawaiyan* aur kamzor kidney",
+"tts": "वजह नंबर सात: कुछ दवाइयाँ और कमज़ोर किडनी।"
+},
+{
+"show": "Peshaab badhane wali *BP ki dawai*",
+"tts": "बीपी में दी जाने वाली कुछ पेशाब बढ़ाने वाली दवाइयाँ यूरिक एसिड बढ़ा सकती हैं।",
+"m": "pill",
+"fx": "warn"
+},
+{
+"show": "Kuch aur dawaiyan bhi *asar* karti hain",
+"tts": "कुछ और दवाइयाँ भी असर करती हैं।",
+"m": "pill"
+},
+{
+"show": "Dawai *khud se band* mat karo",
+"tts": "लेकिन दवाई खुद से बंद मत करो। डॉक्टर को बताओ, वो बदल सकते हैं।",
+"m": "pill",
+"fx": "check",
+"tag": "DHYAAN DO"
+},
+{
+"show": "Low-dose aspirin? *Khud se mat chhodo*",
+"tts": "दिल के लिए कम डोज़ वाली एस्पिरिन भी थोड़ा असर कर सकती है, लेकिन इसे खुद से कभी मत छोड़ो।",
+"m": "heart",
+"fx": "warn"
+},
+{
+"show": "Kidney kamzor → *nikaas kam*",
+"tts": "और किडनी कमज़ोर हो, तो यूरिक एसिड ठीक से बाहर नहीं निकलता। इसलिए किडनी टेस्ट भी ज़रूरी।",
+"m": "kidney",
+"fx": "warn"
+},
+{
+"type": "chapter",
+"n": 8,
+"of": 8,
+"label": "WAJAH",
+"title": "*Genes* aur baithe rehna",
+"tts": "वजह नंबर आठ: खानदानी असर, और दिन भर बैठे रहना।"
+},
+{
+"show": "Family mein gout? *Tumhara risk* zyada",
+"tts": "परिवार में किसी को गाउट है, तो तुम्हारा खतरा भी ज़्यादा है।",
+"m": "bust",
+"fx": "warn",
+"p": {
+"organ": "kidney"
+}
+},
+{
+"show": "Kuch logon ki kidney *genes se* kam nikalti",
+"tts": "कुछ लोगों की किडनी जीन्स की वजह से ही यूरिक एसिड कम निकालती है।",
+"m": "kidney"
+},
+{
+"show": "Kam activity → *wazan aur insulin* bigde",
+"tts": "कम चलना फिरना वज़न और इंसुलिन दोनों बिगाड़ता है।",
+"m": "clock",
+"fx": "x"
+},
+{
+"show": "Hafte mein *150 minute* exercise",
+"tts": "हफ्ते में डेढ़ सौ मिनट एक्सरसाइज़, जैसे तेज़ चलना, साइकिल, तैराकी।",
+"m": "dumbbell",
+"fx": "good"
+},
+{
+"show": "Attack ke time *tez exercise* nahi",
+"tts": "लेकिन गाउट के अटैक के समय उस जोड़ पर ज़ोर मत डालो।",
+"m": "joint",
+"fx": "warn"
+},
+{
+"show": "Genes nahi badal sakte, *aadatein* badal sakte ho",
+"tts": "जीन्स नहीं बदल सकते, लेकिन आदतें बदल सकते हो।",
+"m": "dumbbell",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 9,
+"of": 9,
+"label": "PLAN",
+"title": "Uric acid ka *plan*",
+"tts": "अब बात करते हैं प्लान की।"
+},
+{
+"type": "list",
+"show": "Pehle *test*",
+"items": [
+"*Serum uric acid* blood test",
+"Saath mein *kidney*, sugar, lipid",
+"Report *doctor* ko dikhao"
+],
+"tts": "पहले टेस्ट: सीरम यूरिक एसिड का ब्लड टेस्ट, साथ में किडनी, शुगर, और कोलेस्ट्रॉल। रिपोर्ट डॉक्टर को दिखाओ।",
+"m": "drop"
+},
+{
+"type": "list",
+"show": "Kya *kam* karo",
+"items": [
+"Red meat, *kaleji*, kuch seafood",
+"*Beer*, sharab",
+"Cold drink, *packet juice*"
+],
+"tts": "क्या कम करो: रेड मीट, कलेजी, कुछ सी फूड, बियर और शराब, कोल्ड ड्रिंक और पैकेट जूस।",
+"m": "plate"
+},
+{
+"type": "list",
+"show": "Kya *badhao*",
+"items": [
+"*Paani* 8-10 glass",
+"Sabzi, dal, *saabut anaaj*",
+"Low-fat *doodh, dahi*"
+],
+"tts": "क्या बढ़ाओ: पानी आठ दस गिलास, सब्ज़ी, दाल, साबुत अनाज, और कम फैट वाला दूध दही, जो रिसर्च में फायदेमंद दिखे हैं।",
+"m": "glass"
+},
+{
+"type": "list",
+"show": "Aur *3 aadatein*",
+"items": [
+"Roz *30 min* walk",
+"Wazan *dheere* kam",
+"Bhookha mat raho, *crash diet* nahi"
+],
+"tts": "और तीन आदतें: रोज़ तीस मिनट वॉक, वज़न धीरे धीरे कम, और क्रैश डाइट नहीं।",
+"m": "dumbbell"
+},
+{
+"show": "Ayurveda: *giloy, punarnava* ka zikr",
+"tts": "आयुर्वेद में गिलोय और पुनर्नवा का ज़िक्र मिलता है, लेकिन इन पर रिसर्च अभी कम है। डॉक्टर की सलाह से ही लो।",
+"m": "herb",
+"tag": "AYURVEDA",
+"p": {
+"herb": "roots",
+"color": "#8b5a2b"
+}
+},
+{
+"show": "Attack aaye toh: *aaraam, barf*, doctor",
+"tts": "गाउट का अटैक आए तो जोड़ को आराम दो, कपड़े में लपेट कर बर्फ लगाओ, और डॉक्टर को दिखाओ।",
+"m": "joint",
+"fx": "check"
+},
+{
+"show": "Uric acid ki dawai: *sirf doctor* se",
+"tts": "यूरिक एसिड कम करने की दवाई सिर्फ डॉक्टर की सलाह से, और खुद से बंद मत करो।",
+"m": "pill",
+"fx": "warn"
+},
+{
+"show": "Jod laal, garam + *bukhaar* = turant doctor",
+"tts": "अगर जोड़ बहुत लाल, गरम हो, और साथ में बुखार हो, तो ये इन्फेक्शन हो सकता है। तुरंत डॉक्टर के पास जाओ।",
+"m": "joint",
+"fx": "warn",
+"tag": "RED FLAG"
+},
+{
+"show": "High hai par dard nahi? *Phir bhi* dhyaan",
+"tts": "यूरिक एसिड हाई है पर दर्द नहीं? फिर भी आदतें सुधारो, और डॉक्टर से पूछो कि दवाई की ज़रूरत है या नहीं।",
+"m": "drop",
+"fx": "check",
+"p": {
+"color": "#e8a317"
+}
+},
+{
+"show": "Control mein = *jod aur kidney* safe",
+"tts": "यूरिक एसिड कंट्रोल में, तो जोड़ और किडनी दोनों सुरक्षित।",
+"m": "kidney",
+"fx": "good"
+},
+{
+"type": "comments",
+"show": "Tumhara *uric acid* kitna aaya tha?",
+"lines": [
+"Kabhi check nahi kiya",
+"7 se upar 😬",
+"Normal hai!"
+],
+"tts": "तुम्हारा यूरिक एसिड आखिरी बार कितना आया था? कमेंट में बताओ।",
+"m": "drop",
+"p": {
+"color": "#e8a317"
+}
+},
+{
+"type": "follow",
+"show": "Aisi aur *science + ayurveda* videos",
+"tts": "वीडियो काम का लगा तो लाइक करो, शेयर करो, और ऐसी और वीडियो के लिए लियोवेदा को फॉलो करो। मिलते हैं अगली वीडियो में।"
+}
+]
+}
