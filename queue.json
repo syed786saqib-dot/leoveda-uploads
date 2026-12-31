@@ -281,6 +281,19 @@
     "youtube": "CQ8F6Ou8898"
    },
    "media_removed": true
+  },
+  {
+   "day": 75,
+   "folder": "queue/day75",
+   "kind": "short",
+   "status": "pending",
+   "platforms": [
+    "youtube",
+    "instagram"
+   ],
+   "posted_on": null,
+   "done": {},
+   "media_removed": false
   }
  ]
 }

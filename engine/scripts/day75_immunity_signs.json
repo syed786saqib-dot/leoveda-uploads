@@ -1,0 +1,18 @@
+{"id":"day75_immunity_signs","day":75,"format":"short","rate":"+12%","beats":[
+ {"show":"Baar baar *sardi-zukaam*? Immunity ka signal","tts":"बार बार सर्दी ज़ुकाम? ये तुम्हारी इम्यूनिटी का सिग्नल हो सकता है।","m":"cells","p":{"color":"#ffffff"},"fx":"warn","tag":"5 SIGNS"},
+ {"show":"Bade log: saal mein *2-3 baar* zukaam normal","tts":"बड़ों को साल में दो तीन बार ज़ुकाम होना आम बात है।","m":"clock"},
+ {"show":"Sign 1: *har mahine* bimaar","tts":"साइन एक: लगभग हर महीने बीमार पड़ना।","m":"bacteria","fx":"warn"},
+ {"show":"Sign 2: zukaam *hafton* tak","tts":"साइन दो: ज़ुकाम ठीक होने में हफ्तों लगना।","m":"clock","fx":"warn"},
+ {"show":"Sign 3: chot *der se* bharna","tts":"साइन तीन: छोटी चोट भी देर से भरना।","m":"cells","p":{"color":"#d62839"},"fx":"warn"},
+ {"show":"Sign 4: *hamesha thakaan*","tts":"साइन चार: हर समय थकान, जो आराम से भी न जाए।","m":"battery","p":{"from":0.7,"to":0.15},"fx":"warn"},
+ {"show":"Sign 5: pet *baar baar* kharaab","tts":"साइन पाँच: पेट बार बार खराब। इम्यूनिटी का बड़ा हिस्सा आंतों में होता है।","m":"intestine","fx":"warn"},
+ {"show":"Wajah: *neend* kam","tts":"बड़ी वजहें: नींद कम। सोते समय शरीर बचाव वाले सेल्स तैयार करता है।","m":"bed","fx":"night"},
+ {"show":"Stress, *sugar*, junk food","tts":"लगातार स्ट्रेस, ज़्यादा चीनी, और जंक फूड भी इम्यूनिटी कमज़ोर करते हैं।","m":"sugar","fx":"x"},
+ {"show":"*Vitamin D* aur protein ki kami","tts":"और विटामिन डी, आयरन, प्रोटीन की कमी भी।","m":"sun","fx":"warn"},
+ {"type":"list","show":"Leoveda *Plan*","items":["Roz *7-8 ghante* neend","Thali mein *protein*, phal, sabzi","Roz *20 min* dhoop + walk"],"tts":"प्लान: सात आठ घंटे नींद। थाली में प्रोटीन, फल, सब्ज़ी। और रोज़ बीस मिनट धूप और वॉक।","m":"plate"},
+ {"show":"*Haath dhona*: sabse sasta bachaav","tts":"और साबुन से हाथ धोना, सबसे सस्ता बचाव।","m":"drop","fx":"good"},
+ {"show":"Ayurveda: *tulsi, adrak*, haldi","tts":"आयुर्वेद में तुलसी, अदरक और हल्दी वाला काढ़ा आम है। सप्लीमेंट डॉक्टर की सलाह से।","m":"herb","p":{"herb":"leaf"},"tag":"AYURVEDA"},
+ {"show":"Saal mein *6+ infection*? Doctor se jaanch","tts":"साल में बहुत बार इन्फेक्शन हो, तो डॉक्टर से खून की जाँच करवाओ।","m":"drop","p":{"color":"#d62839"},"fx":"check"},
+ {"type":"comments","show":"Tum saal mein *kitni baar* bimaar padte ho?","lines":["1-2 baar 💪","Har mahine 🤧","Kabhi nahi!"],"tts":"तुम साल में कितनी बार बीमार पड़ते हो? कमेंट करो।","m":"cells","p":{"color":"#ffffff"}},
+ {"type":"follow","show":"Aisi aur *sach wali* health tips","tts":"ऐसी और हेल्थ टिप्स के लिए लियोवेदा को फॉलो करो।"}
+]}
