@@ -72,3 +72,6 @@ YouTube description.
 ```
 
 `at` is the time of a frame with a clear 3D model, which becomes the thumbnail art.
+
+Note: YouTube rejects descriptions that contain `<` or `>` ("invalid video description").
+Write "5% se zyada" instead of ">5%" in yt_description.
