@@ -11,6 +11,11 @@ Engine: engine/ (OpenMotion/HyperFrames, see engine/README.md). Template: engine
 - [x] Day 70: Sugar/Diabetes Ke 8 Shuruaati Signs
 - [x] Day 72: Kabz (Constipation): 8 Wajah Aur Aasaan Ilaaj
 - [x] Day 74: Uric Acid Badhne Ki 8 Wajah
-- [ ] Fatty Liver: 8 Signs Aur Kaise Theek Kare
+- [x] Day 76: Fatty Liver: 8 Signs Aur Kaise Theek Kare
 - [ ] Kamar Dard (Lower Back Pain): 8 Galtiyan
 - [ ] High Cholesterol: 8 Asli Wajah
+- [ ] High BP: 8 Galtiyan Jo BP Badhati Hain
+- [ ] Thyroid Kam (Hypothyroid) Ke 8 Signs
+- [ ] Neend Na Aana (Insomnia): 8 Asli Wajah
+- [ ] Kidney Stone (Pathri): 8 Wajah Aur Bachaav
+- [ ] Vitamin B12 Aur D Ki Kami Ke 8 Signs

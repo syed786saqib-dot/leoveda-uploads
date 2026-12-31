@@ -1,0 +1,540 @@
+{
+"id": "day76_fatty_liver",
+"day": 76,
+"format": "long",
+"disclaimer": "Sirf jaankaari ke liye. Jaanch aur ilaaj ke liye doctor se milein. Koi bhi supplement doctor ki salah se.",
+"beats": [
+{
+"show": "Sharab nahi peete, phir bhi *fatty liver*?",
+"tts": "शराब नहीं पीते, फिर भी अल्ट्रासाउंड में फैटी लिवर आया? तुम अकेले नहीं हो।",
+"m": "liver",
+"fx": "warn",
+"tag": "FATTY LIVER"
+},
+{
+"type": "stat",
+"value": 38,
+"suf": "%",
+"show": "India mein lagbhag *38%* bade logon mein",
+"tts": "भारतीय स्टडीज़ के रिव्यू के हिसाब से लगभग अड़तीस प्रतिशत बड़े लोगों में बिना शराब वाला फैटी लिवर है।",
+"m": "liver",
+"tag": "RESEARCH"
+},
+{
+"show": "Liver: body ki *factory*",
+"tts": "लिवर शरीर की फैक्ट्री है। खाना प्रोसेस करना, ज़हर साफ करना, ऊर्जा जमा करना, सब यही करता है।",
+"m": "liver",
+"fx": "good"
+},
+{
+"show": "Zyada cheeni, calorie → liver mein *charbi*",
+"tts": "जब हम ज़रूरत से ज़्यादा चीनी और कैलोरी खाते हैं, तो लिवर उसे चर्बी बना कर अपने अंदर ही जमा करने लगता है।",
+"m": "fat",
+"fx": "warn"
+},
+{
+"show": "5% se zyada charbi = *fatty liver*",
+"tts": "जब लिवर के वज़न का पाँच प्रतिशत से ज़्यादा हिस्सा चर्बी हो जाए, तो उसे फैटी लिवर कहते हैं।",
+"m": "liver",
+"fx": "warn"
+},
+{
+"show": "Aage: *sujan*, phir sakht liver",
+"tts": "ध्यान न दो तो आगे लिवर में सूजन, फिर सख्ती, यानी फाइब्रोसिस, और बहुत आगे सिरोसिस हो सकता है।",
+"m": "liver",
+"fx": "x"
+},
+{
+"show": "Achchhi khabar: *shuru mein theek* ho sakta hai",
+"tts": "अच्छी खबर: शुरुआती फैटी लिवर अक्सर लाइफस्टाइल बदलने से काफी हद तक ठीक हो सकता है।",
+"m": "liver",
+"fx": "good"
+},
+{
+"show": "Naya naam: *MASLD*",
+"tts": "डॉक्टर अब इसे एमएएसएलडी भी कहते हैं, यानी मेटाबॉलिज़्म से जुड़ा फैटी लिवर।",
+"m": "liver"
+},
+{
+"show": "Aaj: *8 signs* + theek karne ka plan",
+"tts": "आज देखेंगे फैटी लिवर के आठ साइन, और इसे ठीक करने का आसान प्लान। चलो शुरू करते हैं।",
+"m": "liver",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 1,
+"of": 8,
+"label": "SIGN",
+"title": "Pet ki *charbi*, badhti kamar",
+"tts": "साइन नंबर एक: पेट की चर्बी और बढ़ती कमर।"
+},
+{
+"show": "Haath-pair patle, *pet bahar*?",
+"tts": "हाथ पैर पतले, लेकिन पेट बाहर? ये अंदर की चर्बी का संकेत है।",
+"m": "waist",
+"fx": "warn",
+"p": {
+"big": true
+}
+},
+{
+"show": "Andar ki charbi seedhe *liver* tak",
+"tts": "पेट के अंदर की चर्बी से निकलने वाला फैट सीधे लिवर तक पहुँचता है।",
+"m": "fat",
+"fx": "x"
+},
+{
+"show": "Wazan normal ho tab bhi *ho sakta* hai",
+"tts": "भारतीयों में वज़न नॉर्मल होने पर भी पेट की चर्बी और फैटी लिवर हो सकता है।",
+"m": "scale",
+"fx": "warn"
+},
+{
+"show": "Fructose aur *cold drink* seedhe liver mein charbi",
+"tts": "कोल्ड ड्रिंक और पैकेट जूस का फ्रुक्टोज़ सीधे लिवर में जा कर चर्बी बनता है।",
+"m": "sugar",
+"fx": "x"
+},
+{
+"show": "Kamar naapo: mard *90 cm*, aurat *80 cm*",
+"tts": "कमर नापो। मर्दों में नब्बे सेंटीमीटर और औरतों में अस्सी सेंटीमीटर से ज़्यादा हो, तो ध्यान दो।",
+"m": "waist",
+"fx": "check"
+},
+{
+"type": "chapter",
+"n": 2,
+"of": 8,
+"label": "SIGN",
+"title": "Bina wajah *thakaan*",
+"tts": "साइन नंबर दो: बिना वजह थकान।"
+},
+{
+"show": "Neend poori, phir bhi *susti**",
+"tts": "नींद पूरी, फिर भी दिन भर सुस्ती और भारीपन।",
+"m": "battery",
+"fx": "warn",
+"p": {
+"from": 0.7,
+"to": 0.2
+}
+},
+{
+"show": "Liver ka kaam bigde → *energy* bigde",
+"tts": "लिवर ऊर्जा को जमा करने और छोड़ने का काम करता है। ये बिगड़े, तो थकान लगती है।",
+"m": "liver",
+"fx": "warn"
+},
+{
+"show": "Dhyaan na lagna, *bhaari sir*",
+"tts": "कुछ लोगों को ध्यान न लगना और सिर भारी रहना भी महसूस होता है।",
+"m": "brain",
+"fx": "warn"
+},
+{
+"show": "Raat ko *kharraate*? Sleep apnea bhi jude",
+"tts": "रात को ज़ोर के खर्राटे और साँस रुकना, यानी स्लीप एपनिया, भी फैटी लिवर से जुड़ा पाया गया है।",
+"m": "bed",
+"fx": "night"
+},
+{
+"show": "Thakaan ki kai wajah, *jaanch* zaroori",
+"tts": "थकान की कई वजहें होती हैं, इसलिए अंदाज़ा नहीं, जाँच ज़रूरी है।",
+"m": "drop",
+"fx": "check"
+},
+{
+"type": "chapter",
+"n": 3,
+"of": 8,
+"label": "SIGN",
+"title": "Pet mein *daayi taraf* bhaaripan",
+"tts": "साइन नंबर तीन: पेट में दाईं तरफ ऊपर भारीपन।"
+},
+{
+"show": "Pasliyon ke neeche *daayi taraf*",
+"tts": "लिवर पेट में दाईं तरफ, पसलियों के नीचे होता है।",
+"m": "liver"
+},
+{
+"show": "Liver phoole toh *halka dard*, bhaaripan",
+"tts": "जब लिवर में चर्बी से वो थोड़ा फूल जाता है, तो वहाँ हल्का दर्द या भारीपन महसूस हो सकता है।",
+"m": "liver",
+"fx": "warn"
+},
+{
+"show": "Zyadatar logon mein *koi dard nahi*",
+"tts": "लेकिन याद रखो, ज़्यादातर लोगों में फैटी लिवर में कोई दर्द नहीं होता। ये चुपचाप बढ़ता है।",
+"m": "clock",
+"fx": "warn"
+},
+{
+"show": "Khaane ke baad *pet phoolna*, gas",
+"tts": "कुछ लोगों को खाने के बाद पेट फूलना और भारीपन भी लगता है, हालाँकि इसकी और भी वजहें हो सकती हैं।",
+"m": "stomach",
+"fx": "warn"
+},
+{
+"show": "Tez dard + bukhaar = *turant doctor*",
+"tts": "अगर तेज़ दर्द, बुखार या उल्टी हो, तो ये कुछ और हो सकता है। तुरंत डॉक्टर को दिखाओ।",
+"m": "bust",
+"fx": "check",
+"p": {
+"organ": "liver"
+}
+},
+{
+"type": "chapter",
+"n": 4,
+"of": 8,
+"label": "SIGN",
+"title": "Gardan par *kaale dhabbe*",
+"tts": "साइन नंबर चार: गर्दन और बगल में काले धब्बे।"
+},
+{
+"show": "Gardan ke peeche *kaali, mote* skin",
+"tts": "गर्दन के पीछे या बगल में काली, मोटी, मखमली त्वचा?",
+"m": "bust",
+"fx": "warn"
+},
+{
+"show": "Ye *insulin resistance* ka sign",
+"tts": "ये इंसुलिन रेज़िस्टेंस का संकेत है।",
+"m": "hormone",
+"fx": "warn",
+"p": {
+"color": "#3fb2ff"
+}
+},
+{
+"show": "Skin tags: *chhote masse*",
+"tts": "गर्दन और बगल में छोटे छोटे मस्से जैसे स्किन टैग भी इंसुलिन रेज़िस्टेंस से जुड़े होते हैं।",
+"m": "bust",
+"fx": "warn"
+},
+{
+"show": "Fix shuru: *meetha aur maida* kam",
+"tts": "यहीं से फिक्स शुरू होता है: मीठा और मैदा कम।",
+"m": "sugar",
+"fx": "check"
+},
+{
+"show": "Insulin resistance = fatty liver ki *jad*",
+"tts": "और इंसुलिन रेज़िस्टेंस ही फैटी लिवर की सबसे बड़ी जड़ है। इंसुलिन ठीक से काम न करे, तो लिवर और चर्बी बनाता है।",
+"m": "liver",
+"fx": "x"
+},
+{
+"type": "chapter",
+"n": 5,
+"of": 8,
+"label": "SIGN",
+"title": "Report mein *SGPT* badha",
+"tts": "साइन नंबर पाँच: रिपोर्ट में एसजीपीटी, यानी एएलटी बढ़ा हुआ।"
+},
+{
+"show": "*LFT* test: liver ka report card",
+"tts": "एलएफटी यानी लिवर फंक्शन टेस्ट, लिवर का रिपोर्ट कार्ड है।",
+"m": "drop",
+"p": {
+"color": "#e8a317"
+}
+},
+{
+"show": "SGPT badha = liver cells *pareshaan*",
+"tts": "एसजीपीटी या एएलटी बढ़ा हो, तो लिवर के सेल्स पर दबाव का संकेत है।",
+"m": "cells",
+"fx": "warn",
+"p": {
+"color": "#e8a317"
+}
+},
+{
+"show": "Lekin *normal SGPT* mein bhi fatty liver ho sakta",
+"tts": "लेकिन ध्यान दो, एसजीपीटी नॉर्मल हो, तब भी फैटी लिवर हो सकता है।",
+"m": "drop",
+"fx": "warn"
+},
+{
+"show": "SGOT, GGT bhi *dekhte* hain",
+"tts": "डॉक्टर एसजीओटी, जीजीटी जैसी और वैल्यू भी साथ में देखते हैं।",
+"m": "drop",
+"p": {
+"color": "#e8a317"
+}
+},
+{
+"show": "Report *doctor* ko dikhao, khud mat padho",
+"tts": "रिपोर्ट हमेशा डॉक्टर को दिखाओ, इंटरनेट से खुद डायग्नोसिस मत करो।",
+"m": "bust",
+"fx": "check",
+"p": {
+"organ": "liver"
+}
+},
+{
+"type": "chapter",
+"n": 6,
+"of": 8,
+"label": "SIGN",
+"title": "Ultrasound mein *grade*",
+"tts": "साइन नंबर छह: अल्ट्रासाउंड में फैटी लिवर ग्रेड।"
+},
+{
+"show": "Grade 1, 2, 3: *charbi kitni*",
+"tts": "अल्ट्रासाउंड में ग्रेड एक, दो, तीन, बताता है कि लिवर में चर्बी लगभग कितनी है।",
+"m": "liver"
+},
+{
+"show": "Grade 1 bhi *warning* hai",
+"tts": "ग्रेड वन को हल्के में मत लो। ये शुरुआती चेतावनी है, और यही ठीक करने का सबसे अच्छा समय है।",
+"m": "liver",
+"fx": "warn"
+},
+{
+"show": "Aksar *kisi aur* test mein pakda jaata",
+"tts": "ज़्यादातर लोगों में फैटी लिवर किसी और वजह से कराए गए अल्ट्रासाउंड में पकड़ा जाता है।",
+"m": "liver"
+},
+{
+"show": "Report aaye toh *ghabrao mat*, plan banao",
+"tts": "रिपोर्ट आए तो घबराओ मत, डॉक्टर के साथ प्लान बनाओ।",
+"m": "bust",
+"fx": "good",
+"p": {
+"organ": "liver"
+}
+},
+{
+"show": "Sakhti check: *FibroScan*",
+"tts": "लिवर कितना सख्त हुआ, ये जानने के लिए डॉक्टर फाइब्रोस्कैन जैसा टेस्ट बता सकते हैं।",
+"m": "gauge",
+"fx": "check",
+"p": {
+"to": 0.4
+}
+},
+{
+"type": "chapter",
+"n": 7,
+"of": 8,
+"label": "SIGN",
+"title": "Sugar, *triglyceride*, BP high",
+"tts": "साइन नंबर सात: शुगर, ट्राइग्लिसराइड और बीपी हाई।"
+},
+{
+"show": "Ye sab *ek parivaar*",
+"tts": "शुगर, बीपी, ट्राइग्लिसराइड, पेट की चर्बी, और फैटी लिवर अक्सर साथ आते हैं।",
+"m": "cells",
+"fx": "warn",
+"p": {
+"color": "#d62839"
+}
+},
+{
+"show": "Diabetes walon mein fatty liver *bahut aam*",
+"tts": "डायबिटीज़ वालों में फैटी लिवर बहुत आम है, और जल्दी बढ़ सकता है।",
+"m": "sugar",
+"fx": "warn"
+},
+{
+"show": "Fatty liver = *dil ka khatra* bhi",
+"tts": "और फैटी लिवर वालों में दिल की बीमारी का खतरा भी बढ़ता है।",
+"m": "heart",
+"fx": "warn"
+},
+{
+"show": "*Thyroid* kam bhi ek wajah",
+"tts": "थायरॉइड कम होना भी फैटी लिवर से जुड़ा हो सकता है।",
+"m": "hormone",
+"p": {
+"color": "#3fb2ff"
+}
+},
+{
+"show": "Ek mile toh *baaki bhi* check karo",
+"tts": "इसलिए इनमें से एक भी मिले, तो बाकी सब भी चेक करवाओ।",
+"m": "drop",
+"fx": "check"
+},
+{
+"type": "chapter",
+"n": 8,
+"of": 8,
+"label": "SIGN",
+"title": "Der wale *khatre ke* signs",
+"tts": "साइन नंबर आठ: देर वाले खतरे के साइन।"
+},
+{
+"show": "Aankh, skin *peeli*",
+"tts": "आँखें या त्वचा पीली होना।",
+"m": "eye",
+"fx": "warn",
+"tag": "RED FLAG"
+},
+{
+"show": "Pet mein *paani*, pairon mein sujan",
+"tts": "पेट में पानी भरना, पैरों में सूजन।",
+"m": "liver",
+"fx": "x"
+},
+{
+"show": "Khoon ki ulti, *kaala* mal, behoshi",
+"tts": "खून की उल्टी, काला मल, या बहुत भ्रम और बेहोशी।",
+"m": "drop",
+"fx": "warn",
+"p": {
+"color": "#d62839"
+}
+},
+{
+"show": "Bahut *khujli*, aasaani se neel padna",
+"tts": "बहुत खुजली, या आसानी से नील पड़ना भी लिवर की कमज़ोरी का संकेत हो सकता है।",
+"m": "cells",
+"fx": "warn",
+"p": {
+"color": "#6b4ea8"
+}
+},
+{
+"show": "Ye dikhein toh *turant hospital*",
+"tts": "ये साइन लिवर के बहुत ज़्यादा नुकसान के हो सकते हैं। ऐसा हो, तो तुरंत अस्पताल जाओ।",
+"m": "bust",
+"fx": "warn",
+"p": {
+"organ": "liver"
+}
+},
+{
+"type": "chapter",
+"n": 9,
+"of": 9,
+"label": "PLAN",
+"title": "Fatty liver ka *plan*",
+"tts": "अब बात करते हैं फैटी लिवर ठीक करने के प्लान की।"
+},
+{
+"type": "stat",
+"value": 10,
+"suf": "%",
+"show": "Wazan *7-10%* kam → liver ki charbi kaafi kam",
+"tts": "रिसर्च में वज़न सात से दस प्रतिशत कम करने से लिवर की चर्बी और सूजन काफी कम हुई।",
+"m": "scale",
+"tag": "RESEARCH"
+},
+{
+"show": "Jaise *80 kg* → 6-8 kg kam",
+"tts": "जैसे अस्सी किलो हो, तो छह से आठ किलो कम करना। धीरे धीरे, महीने में दो तीन किलो।",
+"m": "scale",
+"fx": "good"
+},
+{
+"type": "list",
+"show": "Kya *band ya kam*",
+"items": [
+"*Sharab*: bilkul band",
+"Cold drink, mithai, *packet juice*",
+"Maida, *tali* cheezein"
+],
+"tts": "क्या बंद या कम करो: शराब बिल्कुल बंद। कोल्ड ड्रिंक, मिठाई, पैकेट जूस। मैदा और तली चीज़ें।",
+"m": "liver"
+},
+{
+"type": "list",
+"show": "Kya *badhao*",
+"items": [
+"Sabzi, dal, *saabut anaaj*",
+"Protein: *dal, dahi, paneer, anda*",
+"Phal: *saabut*, juice nahi"
+],
+"tts": "क्या बढ़ाओ: सब्ज़ी, दाल, साबुत अनाज। प्रोटीन के लिए दाल, दही, पनीर, अंडा। और फल साबुत, जूस नहीं।",
+"m": "plate"
+},
+{
+"type": "list",
+"show": "*Exercise*",
+"items": [
+"Hafte mein *150 min* tez chalna",
+"Hafte mein *2 din* weight/strength",
+"Wazan na ghate tab bhi *fayda*"
+],
+"tts": "एक्सरसाइज़: हफ्ते में डेढ़ सौ मिनट तेज़ चलना, हफ्ते में दो दिन स्ट्रेंथ ट्रेनिंग। वज़न न घटे, तब भी लिवर को फायदा होता है।",
+"m": "dumbbell"
+},
+{
+"show": "Coffee? *Bina cheeni*, kuch research mein fayda",
+"tts": "कुछ रिसर्च में बिना चीनी वाली कॉफी पीने वालों में लिवर का बेहतर हाल दिखा। लेकिन ये ज़रूरी नहीं, और ज़्यादा मत पियो।",
+"m": "chai",
+"fx": "good"
+},
+{
+"show": "Khaana *dheere* aur samay par",
+"tts": "खाना धीरे खाओ, समय पर खाओ, और रात को देर से भारी डिनर मत करो।",
+"m": "clock",
+"fx": "good"
+},
+{
+"show": "Raat ko *7 ghante* neend",
+"tts": "और रात को सात घंटे की नींद। कम नींद भी इंसुलिन बिगाड़ती है।",
+"m": "bed",
+"fx": "night"
+},
+{
+"show": "Ayurveda: *bhumi amla, kutki* ka zikr",
+"tts": "आयुर्वेद में भूमि आंवला और कुटकी का ज़िक्र मिलता है, लेकिन इन पर रिसर्च अभी कम है।",
+"m": "herb",
+"tag": "AYURVEDA",
+"p": {
+"herb": "leaf"
+}
+},
+{
+"show": "Liver detox *supplement*? Saavdhaan!",
+"tts": "सावधान: बाज़ार के कुछ लिवर डिटॉक्स और हर्बल सप्लीमेंट खुद लिवर को नुकसान पहुँचा सकते हैं। कुछ भी डॉक्टर की सलाह से ही लो।",
+"m": "pill",
+"fx": "warn",
+"tag": "DHYAAN DO"
+},
+{
+"show": "Har *6-12 mahine* jaanch",
+"tts": "हर छह से बारह महीने में एलएफटी और ज़रूरत हो तो अल्ट्रासाउंड, डॉक्टर के हिसाब से।",
+"m": "clock",
+"fx": "check"
+},
+{
+"show": "Painkiller, paracetamol: *dose se zyada nahi*",
+"tts": "दर्द की दवाइयाँ, खासकर पैरासिटामोल, कभी भी बताई गई डोज़ से ज़्यादा मत लो।",
+"m": "pill",
+"fx": "warn"
+},
+{
+"show": "Hepatitis B *vaccine*? Doctor se poocho",
+"tts": "हेपेटाइटिस बी का टीका लगा है या नहीं, डॉक्टर से पूछो। ये लिवर को एक और खतरे से बचाता है।",
+"m": "pill",
+"fx": "check"
+},
+{
+"show": "Liver *maaf karta* hai, mauka do",
+"tts": "लिवर बहुत माफ करने वाला अंग है। उसे मौका दो, वो खुद को ठीक कर सकता है।",
+"m": "liver",
+"fx": "good"
+},
+{
+"type": "comments",
+"show": "Tumhare ultrasound mein *kya grade* aaya?",
+"lines": [
+"Grade 1",
+"Grade 2 😬",
+"Kabhi karaya nahi"
+],
+"tts": "तुम्हारे अल्ट्रासाउंड में फैटी लिवर का कौन सा ग्रेड आया था? कमेंट में बताओ।",
+"m": "liver"
+},
+{
+"type": "follow",
+"show": "Aisi aur *science + ayurveda* videos",
+"tts": "वीडियो काम का लगा तो लाइक करो, शेयर करो, और ऐसी और वीडियो के लिए लियोवेदा को फॉलो करो। मिलते हैं अगली वीडियो में।"
+}
+]
+}
