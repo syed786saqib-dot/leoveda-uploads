@@ -10,7 +10,7 @@ Posts to YouTube Shorts + Instagram Reels (@leoveda_official only).
 - [x] Day 71: Haldi Wala Doodh: Science Kya Kehta Hai?
 - [x] Day 73: Aankhon Ke Neeche Kaale Ghere Kyun?
 - [x] Day 75: Baar Baar Sardi-Zukaam: Immunity Kamzor Ke 5 Signs
-- [ ] Zyada Namak Ke 5 Chhupe Nuksaan
+- [x] Day 77: Zyada Namak Ke 5 Chhupe Nuksaan
 - [ ] Ek Hafte Cheeni Chhodo Toh Body Mein Kya Hota Hai
 - [ ] Gardan Aur Kandhe Ka Dard: Office Walo Ke Liye Fix
 - [ ] Pet Phoolna (Bloating) Kyun Hota Hai?

@@ -1,0 +1,17 @@
+{"id":"day77_zyada_namak","day":77,"format":"short","rate":"+12%","beats":[
+ {"show":"*Namak*: swaad ka raja, par chhupa dushman?","tts":"नमक, स्वाद का राजा, पर ज़्यादा हो तो छुपा दुश्मन।","m":"salt","fx":"warn","tag":"5 NUKSAAN"},
+ {"show":"WHO: din mein *5 gram* se kam","tts":"विश्व स्वास्थ्य संगठन कहता है: दिन में पाँच ग्राम से कम नमक, यानी लगभग एक छोटा चम्मच।","m":"salt"},
+ {"type":"stat","value":10,"suf":" g","show":"Bharat mein log khaate hain *lagbhag 8-11 g*","tts":"भारत में कई लोग लगभग आठ से ग्यारह ग्राम खाते हैं। करीब दुगना।","m":"salt","tag":"RESEARCH"},
+ {"show":"Nuksaan 1: *BP high*","tts":"नुकसान एक: बीपी हाई। नमक शरीर में पानी रोकता है, और नसों पर दबाव बढ़ता है।","m":"heart","fx":"warn"},
+ {"show":"Nuksaan 2: *kidney* par bojh","tts":"नुकसान दो: किडनी पर बोझ, और पथरी का खतरा।","m":"kidney","fx":"x"},
+ {"show":"Nuksaan 3: *sujan*, phoola chehra","tts":"नुकसान तीन: पैरों में सूजन और सुबह फूला चेहरा।","m":"drop","fx":"warn"},
+ {"show":"Nuksaan 4: *haddiyon* se calcium kam","tts":"नुकसान चार: ज़्यादा नमक पेशाब में कैल्शियम बढ़ाता है, हड्डियों के लिए ठीक नहीं।","m":"bone","fx":"warn"},
+ {"show":"Nuksaan 5: *pyaas*, aur meethi drink","tts":"नुकसान पाँच: ज़्यादा प्यास, और लोग अक्सर मीठी ड्रिंक से बुझाते हैं।","m":"glass","p":{"level":0.3},"fx":"x"},
+ {"show":"Asli namak *chhupa* hai","tts":"असली नमक छुपा है: अचार, पापड़, नमकीन, चिप्स, सॉस, इंस्टेंट नूडल्स, ब्रेड।","m":"plate","fx":"warn","tag":"DHYAAN DO"},
+ {"type":"list","show":"Leoveda *Tarika*","items":["Salad, dahi, phal par *namak nahi*","Achaar, papad *kabhi kabhi*","Packet par *sodium* padho"],"tts":"तरीका: सलाद, दही, फल पर नमक नहीं। अचार पापड़ कभी कभी। और पैकेट पर सोडियम पढ़ो।","m":"salt"},
+ {"show":"Swaad ke liye: *nimbu, jeera, herbs*","tts":"स्वाद के लिए नींबू, भुना जीरा, अदरक, लहसुन और हरी धनिया इस्तेमाल करो।","m":"herb","p":{"herb":"leaf"},"fx":"good"},
+ {"show":"Ayurveda: *sendha namak* bhi namak hi hai","tts":"आयुर्वेद में सेंधा नमक पसंद किया जाता है, पर याद रखो, वो भी नमक ही है। मात्रा कम रखो।","m":"herb","p":{"herb":"powder","color":"#f0c8c8"},"tag":"AYURVEDA"},
+ {"show":"BP, kidney ki bimari? *Doctor* ki salah","tts":"बीपी या किडनी की बीमारी है, तो नमक कितना, डॉक्टर से पूछो।","m":"kidney","fx":"check"},
+ {"type":"comments","show":"Tum khaane mein *upar se namak* daalte ho?","lines":["Haan, hamesha 🧂","Kabhi kabhi","Bilkul nahi!"],"tts":"तुम खाने में ऊपर से नमक डालते हो? कमेंट करो।","m":"salt"},
+ {"type":"follow","show":"Aisi aur *sach wali* health tips","tts":"ऐसी और हेल्थ टिप्स के लिए लियोवेदा को फॉलो करो।"}
+]}
