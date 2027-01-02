@@ -319,14 +319,17 @@
    "day": 77,
    "folder": "queue/day77",
    "kind": "short",
-   "status": "pending",
+   "status": "done",
    "platforms": [
     "youtube",
     "instagram"
    ],
-   "posted_on": null,
-   "done": {},
-   "media_removed": false
+   "posted_on": "2027-01-02",
+   "done": {
+    "youtube": "8STgpnmBQmA",
+    "instagram": "https://www.instagram.com/reel/DhsdNHCM-sD/"
+   },
+   "media_removed": true
   },
   {
    "day": 78,
@@ -359,13 +362,15 @@
    "day": 80,
    "folder": "queue/day80",
    "kind": "long",
-   "status": "pending",
+   "status": "done",
    "platforms": [
     "youtube"
    ],
-   "posted_on": null,
-   "done": {},
-   "media_removed": false
+   "posted_on": "2027-01-02",
+   "done": {
+    "youtube": "UY5nXzvz-zo"
+   },
+   "media_removed": true
   }
  ]
 }
