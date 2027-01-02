@@ -354,6 +354,18 @@
    "posted_on": null,
    "done": {},
    "media_removed": false
+  },
+  {
+   "day": 80,
+   "folder": "queue/day80",
+   "kind": "long",
+   "status": "pending",
+   "platforms": [
+    "youtube"
+   ],
+   "posted_on": null,
+   "done": {},
+   "media_removed": false
   }
  ]
 }

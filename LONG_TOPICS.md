@@ -13,7 +13,7 @@ Engine: engine/ (OpenMotion/HyperFrames, see engine/README.md). Template: engine
 - [x] Day 74: Uric Acid Badhne Ki 8 Wajah
 - [x] Day 76: Fatty Liver: 8 Signs Aur Kaise Theek Kare
 - [x] Day 78: Kamar Dard (Lower Back Pain): 8 Galtiyan
-- [ ] High Cholesterol: 8 Asli Wajah
+- [x] Day 80: High Cholesterol: 8 Asli Wajah
 - [ ] High BP: 8 Galtiyan Jo BP Badhati Hain
 - [ ] Thyroid Kam (Hypothyroid) Ke 8 Signs
 - [ ] Neend Na Aana (Insomnia): 8 Asli Wajah

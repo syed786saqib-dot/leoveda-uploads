@@ -1,0 +1,579 @@
+{
+"id": "day80_cholesterol",
+"day": 80,
+"format": "long",
+"disclaimer": "Sirf jaankaari ke liye. Test aur dawai doctor ki salah se. Dawai khud band na karein.",
+"beats": [
+{
+"show": "Report mein *cholesterol high*? Par koi dard nahi",
+"tts": "रिपोर्ट में कोलेस्ट्रॉल हाई आया? पर कोई दर्द नहीं, कोई लक्षण नहीं?",
+"m": "heart",
+"fx": "warn",
+"tag": "CHOLESTEROL"
+},
+{
+"show": "Yahi toh *khatra* hai: chup-chaap",
+"tts": "यही तो खतरा है। हाई कोलेस्ट्रॉल चुपचाप सालों तक नसों में जमता रहता है।",
+"m": "heart",
+"fx": "x"
+},
+{
+"show": "Cholesterol *dushman nahi*",
+"tts": "पर पहले समझो: कोलेस्ट्रॉल दुश्मन नहीं है। शरीर को हार्मोन, विटामिन डी और सेल्स बनाने के लिए इसकी ज़रूरत है।",
+"m": "cells",
+"fx": "good",
+"p": {
+"color": "#f2c14e"
+}
+},
+{
+"show": "*Liver* khud banata hai zyadatar",
+"tts": "ज़्यादातर कोलेस्ट्रॉल तो लिवर खुद बनाता है। खाने से आने वाला हिस्सा कम होता है।",
+"m": "liver"
+},
+{
+"show": "*LDL* = bura, nason mein jamta",
+"tts": "एल डी एल को बुरा कोलेस्ट्रॉल कहते हैं। ये ज़्यादा हो तो नसों की दीवार में जमता है।",
+"m": "drop",
+"fx": "x",
+"p": {
+"color": "#e0483e"
+}
+},
+{
+"show": "*HDL* = achha, safai karta",
+"tts": "एच डी एल अच्छा कोलेस्ट्रॉल है। ये ज़्यादा कोलेस्ट्रॉल को वापस लिवर तक ले जाता है।",
+"m": "drop",
+"fx": "good",
+"p": {
+"color": "#3fbf7f"
+}
+},
+{
+"show": "*Triglyceride*: khoon ki charbi",
+"tts": "और ट्राइग्लिसराइड, खून में तैरती चर्बी। ये भी रिपोर्ट में देखी जाती है।",
+"m": "fat",
+"fx": "warn"
+},
+{
+"show": "Jamaav → nas *patli* → heart attack, stroke",
+"tts": "जब नसों में जमाव बढ़ता है, तो नस पतली होती है। इससे हार्ट अटैक और स्ट्रोक का खतरा बढ़ता है।",
+"m": "heart",
+"fx": "x"
+},
+{
+"type": "stat",
+"value": 25,
+"suf": "%",
+"show": "Research: Bharat mein *lagbhag 1 mein 4* adult",
+"tts": "भारत में हुई रिसर्च के हिसाब से लगभग हर चार में से एक बड़े व्यक्ति का कोलेस्ट्रॉल हाई पाया गया है।",
+"m": "heart",
+"tag": "RESEARCH"
+},
+{
+"show": "Aaj: *8 asli wajah* + aasaan plan",
+"tts": "आज देखेंगे हाई कोलेस्ट्रॉल की आठ असली वजह, और उसे कम करने का आसान प्लान। चलो शुरू करते हैं।",
+"m": "heart",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 1,
+"of": 8,
+"label": "WAJAH",
+"title": "*Tali hui* aur packet wali cheezein",
+"tts": "वजह नंबर एक: तली हुई और पैकेट वाली चीज़ें।"
+},
+{
+"show": "Samose, pakode, *baar baar garam* tel",
+"tts": "समोसे, पकौड़े, और बार बार गरम किया हुआ तेल। इनमें ट्रांस फैट बन सकता है।",
+"m": "plate",
+"fx": "x"
+},
+{
+"show": "*Trans fat*: LDL badhaye, HDL ghataaye",
+"tts": "ट्रांस फैट सबसे बुरा है: ये बुरा कोलेस्ट्रॉल बढ़ाता है और अच्छा घटाता है।",
+"m": "drop",
+"fx": "x",
+"p": {
+"color": "#e0483e"
+}
+},
+{
+"show": "Biscuit, namkeen, *vanaspati* mein chhupa",
+"tts": "बिस्किट, नमकीन, बेकरी और वनस्पति घी में ये छुपा हो सकता है।",
+"m": "plate",
+"fx": "warn",
+"tag": "DHYAAN DO"
+},
+{
+"show": "Fix: packet par *trans fat 0* dekho",
+"tts": "फिक्स: पैकेट पर ट्रांस फैट और हाइड्रोजनेटेड ऑयल पढ़ो। तेल दोबारा गरम मत करो।",
+"m": "plate",
+"fx": "good"
+},
+{
+"show": "Bahar ka khaana: *hafte mein 1-2* baar",
+"tts": "बाहर का खाना और फास्ट फूड हफ्ते में एक दो बार से ज़्यादा नहीं।",
+"m": "plate",
+"fx": "warn"
+},
+{
+"show": "Tadka haan, *talna* kam",
+"tts": "तड़का ठीक है, पर डीप फ्राई हफ्ते में कभी कभी ही।",
+"m": "plate",
+"fx": "check"
+},
+{
+"type": "chapter",
+"n": 2,
+"of": 8,
+"label": "WAJAH",
+"title": "Zyada *ghee, makhan*, red meat",
+"tts": "वजह नंबर दो: ज़्यादा घी, मक्खन, मलाई और रेड मीट।"
+},
+{
+"show": "*Saturated fat* → LDL upar",
+"tts": "इनमें सैचुरेटेड फैट ज़्यादा है, जो कई लोगों में बुरा कोलेस्ट्रॉल बढ़ाता है।",
+"m": "drop",
+"fx": "warn",
+"p": {
+"color": "#f2c14e"
+}
+},
+{
+"show": "Thoda ghee theek, *katori bhar* nahi",
+"tts": "थोड़ा घी ठीक है। पर हर रोटी पर घी, और मलाई वाली चीज़ें रोज़, ज़्यादा है।",
+"m": "plate",
+"fx": "x"
+},
+{
+"show": "Processed meat: *sausage, salami*",
+"tts": "सॉसेज, सलामी जैसे प्रोसेस्ड मीट में फैट और नमक दोनों ज़्यादा।",
+"m": "plate",
+"fx": "x"
+},
+{
+"show": "Fix: *sarson, moongfali* tel, badal badal kar",
+"tts": "फिक्स: सरसों, मूंगफली या राइस ब्रान जैसे तेल, थोड़ी मात्रा में, बदल बदल कर।",
+"m": "drop",
+"fx": "good",
+"p": {
+"color": "#e8c547"
+}
+},
+{
+"show": "Full cream doodh? *Toned* behtar",
+"tts": "फुल क्रीम दूध की जगह टोंड दूध और घर का दही बेहतर विकल्प हैं।",
+"m": "glass",
+"fx": "good",
+"p": {
+"level": 0.7
+}
+},
+{
+"show": "Protein: *dal, chana, machhli*, anda",
+"tts": "प्रोटीन के लिए दाल, चना, राजमा, मछली और अंडा बेहतर विकल्प हैं।",
+"m": "plate",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 3,
+"of": 8,
+"label": "WAJAH",
+"title": "*Fiber* bahut kam",
+"tts": "वजह नंबर तीन: खाने में फाइबर बहुत कम।"
+},
+{
+"show": "Maida, safed chawal, *sabzi kam*",
+"tts": "मैदा, सफेद चावल, और थाली में सब्ज़ी बहुत कम।",
+"m": "plate",
+"fx": "x"
+},
+{
+"show": "Ghulansheel fiber *cholesterol baandh* leta hai",
+"tts": "घुलनशील फाइबर आंतों में कोलेस्ट्रॉल को बाँध कर बाहर निकालने में मदद करता है।",
+"m": "intestine",
+"fx": "good"
+},
+{
+"show": "*Oats, jau, isabgol*, rajma",
+"tts": "ओट्स, जौ, इसबगोल, राजमा, सेब और अमरूद में ये फाइबर अच्छा है।",
+"m": "herb",
+"fx": "good",
+"p": {
+"herb": "seeds",
+"color": "#c9a23a"
+}
+},
+{
+"show": "Fix: har khaane mein *aadhi thali sabzi*",
+"tts": "फिक्स: हर खाने में आधी थाली सब्ज़ी और सलाद, और रोटी में चोकर वाला आटा।",
+"m": "plate",
+"fx": "good"
+},
+{
+"show": "Saabut phal, *juice nahi*",
+"tts": "फल साबुत खाओ, जूस नहीं। जूस में फाइबर निकल जाता है, चीनी रह जाती है।",
+"m": "herb",
+"fx": "check",
+"p": {
+"herb": "leaf"
+}
+},
+{
+"show": "Isabgol? *Doctor* se maatra poocho",
+"tts": "इसबगोल या कोई सप्लीमेंट लेना हो, तो मात्रा डॉक्टर से पूछो, और पानी ज़्यादा पियो।",
+"m": "glass",
+"fx": "check",
+"p": {
+"level": 0.8
+}
+},
+{
+"type": "chapter",
+"n": 4,
+"of": 8,
+"label": "WAJAH",
+"title": "*Cheeni* aur maida zyada",
+"tts": "वजह नंबर चार: चीनी और मैदा ज़्यादा।"
+},
+{
+"show": "Cheeni → *triglyceride* upar",
+"tts": "ज़्यादा चीनी और मैदा ट्राइग्लिसराइड बढ़ाते हैं, और अच्छा कोलेस्ट्रॉल घटा सकते हैं।",
+"m": "sugar",
+"fx": "x"
+},
+{
+"show": "Cold drink, mithai, *meethi chai* roz",
+"tts": "कोल्ड ड्रिंक, मिठाई, दिन में चार कप मीठी चाय। सब जुड़ता है।",
+"m": "chai",
+"fx": "warn"
+},
+{
+"show": "Liver cheeni ko *charbi* banata hai",
+"tts": "लिवर ज़्यादा चीनी को चर्बी में बदल देता है। इसी से फैटी लिवर भी होता है।",
+"m": "liver",
+"fx": "x"
+},
+{
+"show": "*Packet juice*, flavoured dahi mein bhi cheeni",
+"tts": "पैकेट जूस, फ्लेवर्ड दही और बिस्किट में भी छुपी चीनी होती है।",
+"m": "sugar",
+"fx": "warn"
+},
+{
+"show": "Fix: *meetha aadha*, phir aur kam",
+"tts": "फिक्स: मीठा पहले आधा करो, फिर और कम। चाय में चीनी धीरे धीरे घटाओ।",
+"m": "sugar",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 5,
+"of": 8,
+"label": "WAJAH",
+"title": "Din bhar *baithe* rehna",
+"tts": "वजह नंबर पाँच: दिन भर बैठे रहना, कसरत नहीं।"
+},
+{
+"show": "Kam chalna → *HDL kam*",
+"tts": "कम चलने फिरने से अच्छा कोलेस्ट्रॉल कम रहता है।",
+"m": "muscle",
+"fx": "x"
+},
+{
+"show": "Exercise = *HDL badhaao*",
+"tts": "नियमित कसरत अच्छा कोलेस्ट्रॉल बढ़ाने के सबसे भरोसेमंद तरीकों में से एक है।",
+"m": "dumbbell",
+"fx": "good",
+"tag": "RESEARCH"
+},
+{
+"show": "Hafte mein *150 minute* tez walk",
+"tts": "हफ्ते में डेढ़ सौ मिनट तेज़ चलना, यानी रोज़ लगभग तीस मिनट।",
+"m": "clock",
+"fx": "good"
+},
+{
+"show": "Saath mein *thodi taakat* wali kasrat",
+"tts": "और हफ्ते में दो दिन थोड़ी ताकत वाली कसरत।",
+"m": "dumbbell",
+"fx": "good"
+},
+{
+"show": "Har ghante *2 minute* utho",
+"tts": "ऑफिस में हर घंटे दो मिनट उठ कर चलो। सीढ़ियाँ लो।",
+"m": "clock",
+"fx": "check"
+},
+{
+"show": "Dil ki bimari hai? *Pehle doctor*",
+"tts": "दिल की बीमारी या दर्द हो, तो नई कसरत शुरू करने से पहले डॉक्टर से पूछो।",
+"m": "heart",
+"fx": "check"
+},
+{
+"type": "chapter",
+"n": 6,
+"of": 8,
+"label": "WAJAH",
+"title": "Pet ki *charbi*, zyada wazan",
+"tts": "वजह नंबर छह: पेट की चर्बी और ज़्यादा वज़न।"
+},
+{
+"show": "Pet ki charbi *sabse khatarnaak*",
+"tts": "पेट के अंदर की चर्बी सबसे ज़्यादा नुकसान करती है। ये लिवर और खून की चर्बी से जुड़ी है।",
+"m": "waist",
+"fx": "x",
+"p": {
+"big": true
+}
+},
+{
+"show": "Patla dikhne wale bhi *high* ho sakte",
+"tts": "और पतले दिखने वाले लोगों का भी कोलेस्ट्रॉल हाई हो सकता है। जाँच सबकी ज़रूरी है।",
+"m": "scale",
+"fx": "warn"
+},
+{
+"show": "5-10% wazan kam = *report behtar*",
+"tts": "अपने वज़न का पाँच से दस प्रतिशत कम करना भी रिपोर्ट को बेहतर कर सकता है।",
+"m": "scale",
+"fx": "good"
+},
+{
+"show": "Kamar ka naap: *purush 90 cm* se kam",
+"tts": "भारतीय पुरुषों में कमर नब्बे सेंटीमीटर और महिलाओं में अस्सी सेंटीमीटर से कम रखने की सलाह दी जाती है।",
+"m": "waist",
+"fx": "check"
+},
+{
+"show": "Fix: *raat ka khaana* halka, jaldi",
+"tts": "फिक्स: रात का खाना हल्का और जल्दी। देर रात स्नैक्स बंद।",
+"m": "clock",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 7,
+"of": 8,
+"label": "WAJAH",
+"title": "*Smoking*, sharaab, stress",
+"tts": "वजह नंबर सात: स्मोकिंग, शराब और स्ट्रेस।"
+},
+{
+"show": "Smoking → *HDL kam*, nas kharaab",
+"tts": "स्मोकिंग अच्छा कोलेस्ट्रॉल घटाती है और नसों की दीवार को नुकसान पहुँचाती है।",
+"m": "lungs",
+"fx": "x"
+},
+{
+"show": "*Bidi, hookah*, vape: sab nuksaan",
+"tts": "बीड़ी, हुक्का, वेप, सब नुकसान करते हैं। कोई सुरक्षित तरीका नहीं है।",
+"m": "lungs",
+"fx": "x"
+},
+{
+"show": "Chhodne ke baad *HDL sudharta*",
+"tts": "अच्छी खबर: स्मोकिंग छोड़ने के बाद अच्छा कोलेस्ट्रॉल सुधरने लगता है।",
+"m": "lungs",
+"fx": "good"
+},
+{
+"show": "Sharaab → *triglyceride* upar",
+"tts": "शराब ट्राइग्लिसराइड बढ़ाती है, और लिवर पर भी बोझ डालती है।",
+"m": "glass",
+"fx": "x",
+"p": {
+"level": 0.6
+}
+},
+{
+"show": "Stress, *kam neend* bhi asar",
+"tts": "लगातार स्ट्रेस और कम नींद भी खाने की आदत और कोलेस्ट्रॉल बिगाड़ते हैं।",
+"m": "brain",
+"fx": "warn"
+},
+{
+"show": "Fix: *7 ghante* neend, 10 min saans",
+"tts": "फिक्स: सात घंटे नींद, और रोज़ दस मिनट गहरी साँस या प्राणायाम।",
+"m": "bed",
+"fx": "good"
+},
+{
+"type": "chapter",
+"n": 8,
+"of": 8,
+"label": "WAJAH",
+"title": "*Khandaani* wajah aur bimariyan",
+"tts": "वजह नंबर आठ: खानदानी वजह और दूसरी बीमारियाँ।"
+},
+{
+"show": "*Family history*: genes bhi",
+"tts": "कुछ परिवारों में जीन की वजह से कोलेस्ट्रॉल बहुत कम उम्र में ही हाई होता है।",
+"m": "cells",
+"fx": "warn",
+"p": {
+"color": "#7f8cff"
+}
+},
+{
+"show": "Maa-baap ko *jaldi heart attack*?",
+"tts": "अगर माता पिता या भाई बहन को कम उम्र में हार्ट अटैक हुआ, तो जल्दी जाँच करवाओ।",
+"m": "heart",
+"fx": "warn",
+"tag": "DHYAAN DO"
+},
+{
+"show": "*Thyroid kam*, diabetes, kidney",
+"tts": "थायराइड कम होना, डायबिटीज़ और किडनी की बीमारी भी कोलेस्ट्रॉल बढ़ाती हैं।",
+"m": "hormone",
+"fx": "warn",
+"p": {
+"color": "#ff8a5a"
+}
+},
+{
+"show": "Aankh ke paas *peele daag*? Jaanch karao",
+"tts": "आँखों के पास पीले उभरे दाग कभी कभी बहुत हाई कोलेस्ट्रॉल का इशारा होते हैं। डॉक्टर को दिखाओ।",
+"m": "eye",
+"fx": "warn"
+},
+{
+"show": "Kuch *dawaiyon* ka asar bhi",
+"tts": "कुछ दवाइयाँ भी असर डाल सकती हैं। पर अपनी दवा खुद से बंद मत करो, डॉक्टर से पूछो।",
+"m": "pill",
+"fx": "check"
+},
+{
+"show": "Bachchon mein bhi ho sakta hai",
+"tts": "खानदानी हाई कोलेस्ट्रॉल बच्चों में भी हो सकता है। परिवार में हो, तो बच्चों की जाँच के बारे में डॉक्टर से पूछो।",
+"m": "cells",
+"fx": "check",
+"p": {
+"color": "#7f8cff"
+}
+},
+{
+"show": "Yahan *sirf diet* kaafi nahi",
+"tts": "ऐसे में सिर्फ डाइट काफी नहीं होती। डॉक्टर दवाई दे, तो नियमित लेना ज़रूरी है।",
+"m": "pill",
+"fx": "check"
+},
+{
+"type": "chapter",
+"n": 9,
+"of": 9,
+"label": "PLAN",
+"title": "Cholesterol kam karne ka *plan*",
+"tts": "अब बात करते हैं कोलेस्ट्रॉल कम करने के प्लान की।"
+},
+{
+"show": "Pehla kadam: *lipid profile* test",
+"tts": "पहला कदम: लिपिड प्रोफाइल टेस्ट। बीस साल के बाद, डॉक्टर जितने अंतराल पर कहें।",
+"m": "drop",
+"fx": "check",
+"p": {
+"color": "#e0483e"
+}
+},
+{
+"type": "list",
+"show": "Thali ke *3 niyam*",
+"items": [
+"Aadhi thali *sabzi, salad*",
+"Tali cheezein *hafte mein kabhi*",
+"*Oats, dal, rajma*, phal roz"
+],
+"tts": "थाली के तीन नियम: आधी थाली सब्ज़ी और सलाद। तली चीज़ें हफ्ते में कभी कभी। ओट्स, दाल, राजमा और फल रोज़।",
+"m": "plate"
+},
+{
+"type": "list",
+"show": "Roz ki *3 aadatein*",
+"items": [
+"*30 min* tez walk",
+"Meetha aur maida *aadha*",
+"Smoking *band*, sharaab kam"
+],
+"tts": "रोज़ की तीन आदतें: तीस मिनट तेज़ वॉक। मीठा और मैदा आधा। स्मोकिंग बंद, शराब कम।",
+"m": "clock"
+},
+{
+"show": "Mutthi bhar *akhrot, badaam*",
+"tts": "रोज़ मुट्ठी भर अखरोट या बादाम, बिना नमक वाले, अच्छे फैट देते हैं।",
+"m": "herb",
+"fx": "good",
+"p": {
+"herb": "seeds",
+"color": "#b07a45"
+}
+},
+{
+"show": "Ayurveda: *lahsun, methi, arjun* ka zikr",
+"tts": "आयुर्वेद में लहसुन, मेथी दाना और अर्जुन की छाल का ज़िक्र मिलता है। कोई भी चीज़ दवा की तरह लेने से पहले डॉक्टर की सलाह लो।",
+"m": "herb",
+"tag": "AYURVEDA",
+"p": {
+"herb": "roots",
+"color": "#8b5a2b"
+}
+},
+{
+"show": "Dawai mili? *Khud band* mat karo",
+"tts": "अगर डॉक्टर ने दवाई दी है, तो रिपोर्ट ठीक आने पर भी खुद से बंद मत करो।",
+"m": "pill",
+"fx": "check"
+},
+{
+"show": "Saath mein *BP aur sugar* bhi check",
+"tts": "कोलेस्ट्रॉल के साथ बी पी और शुगर भी चेक करो। तीनों मिल कर दिल का खतरा तय करते हैं।",
+"m": "gauge",
+"fx": "check",
+"p": {
+"to": 0.5
+}
+},
+{
+"show": "*3 mahine* baad dobara test",
+"tts": "आदतें बदलने के तीन महीने बाद डॉक्टर की सलाह से फिर से टेस्ट करवाओ, और फर्क देखो।",
+"m": "clock",
+"fx": "good"
+},
+{
+"type": "list",
+"show": "*Red flags*: turant hospital",
+"items": [
+"Seene mein *dard*, bhaaripan",
+"Saans phoolna, *paseena*",
+"Chehra tedha, haath-pair *kamzor*"
+],
+"tts": "रेड फ्लैग, तुरंत अस्पताल: सीने में दर्द या भारीपन, साँस फूलना और पसीना, या चेहरा टेढ़ा होना और हाथ पैर में कमज़ोरी।",
+"m": "heart"
+},
+{
+"show": "Chhote badlaav, *bada fayda*",
+"tts": "याद रखो, छोटे छोटे बदलाव रोज़ करो, तो दिल को बड़ा फायदा होता है।",
+"m": "heart",
+"fx": "good"
+},
+{
+"type": "comments",
+"show": "Tumhara *cholesterol* kab check hua tha?",
+"lines": [
+"Pichhle saal ✅",
+"Kabhi nahi 😬",
+"Pata nahi!"
+],
+"tts": "तुम्हारा कोलेस्ट्रॉल आखिरी बार कब चेक हुआ था? कमेंट में बताओ।",
+"m": "heart"
+},
+{
+"type": "follow",
+"show": "Aisi aur *science + ayurveda* videos",
+"tts": "वीडियो काम का लगा तो लाइक करो, शेयर करो, और ऐसी और वीडियो के लिए लियोवेदा को फॉलो करो। मिलते हैं अगली वीडियो में।"
+}
+]
+}
