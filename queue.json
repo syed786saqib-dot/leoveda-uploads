@@ -341,6 +341,19 @@
     "youtube": "L7ao8hfD1Co"
    },
    "media_removed": true
+  },
+  {
+   "day": 79,
+   "folder": "queue/day79",
+   "kind": "short",
+   "status": "pending",
+   "platforms": [
+    "youtube",
+    "instagram"
+   ],
+   "posted_on": null,
+   "done": {},
+   "media_removed": false
   }
  ]
 }

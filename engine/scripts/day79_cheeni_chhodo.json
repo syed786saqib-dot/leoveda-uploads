@@ -1,0 +1,120 @@
+{
+"id": "day79_cheeni_chhodo",
+"day": 79,
+"format": "short",
+"rate": "+12%",
+"beats": [
+{
+"show": "*7 din* cheeni chhodo: body mein kya hota hai?",
+"tts": "सात दिन चीनी छोड़ दो, तो शरीर में क्या होता है?",
+"m": "sugar",
+"fx": "warn",
+"tag": "7 DIN CHALLENGE"
+},
+{
+"show": "Sirf *upar ki cheeni*, phal nahi",
+"tts": "बात ऊपर की चीनी की है: चाय, मिठाई, कोल्ड ड्रिंक। फल नहीं।",
+"m": "herb",
+"p": {
+"herb": "leaf"
+}
+},
+{
+"show": "Din 1-3: *craving*, chidchidapan",
+"tts": "दिन एक से तीन: मीठे की तलब, चिड़चिड़ापन। ये नॉर्मल है।",
+"m": "brain",
+"fx": "warn"
+},
+{
+"show": "Din 3-5: energy *steady*",
+"tts": "दिन तीन से पाँच: दोपहर वाली अचानक थकान कम।",
+"m": "battery",
+"p": {
+"from": 0.3,
+"to": 0.85
+},
+"fx": "good"
+},
+{
+"show": "Bhookh *shaant*, kam snacking",
+"tts": "भूख ज़्यादा शांत, और बार बार स्नैक्स की तलब कम।",
+"m": "stomach",
+"fx": "good"
+},
+{
+"show": "Din 5-7: *swaad badalta* hai",
+"tts": "दिन पाँच से सात: स्वाद बदलने लगता है। फल ज़्यादा मीठे लगने लगते हैं।",
+"m": "herb",
+"p": {
+"herb": "seeds",
+"color": "#d62839"
+},
+"fx": "good"
+},
+{
+"show": "Lambe samay: *liver, dil, daant* ko fayda",
+"tts": "और लंबे समय में कम चीनी लिवर, दिल, दाँत और वज़न के लिए फायदेमंद है।",
+"m": "liver",
+"fx": "good"
+},
+{
+"show": "Chhupi cheeni: *ketchup, biscuit, juice*",
+"tts": "छुपी चीनी से बचो: केचप, बिस्किट, पैकेट जूस।",
+"m": "sugar",
+"fx": "x",
+"tag": "DHYAAN DO"
+},
+{
+"type": "list",
+"show": "Leoveda *Tarika*",
+"items": [
+"Chai mein cheeni *aadhi*, phir zero",
+"Meetha mann? *Phal* ya mutthi bhar nuts",
+"Packet par *sugar* padho"
+],
+"tts": "तरीका: चाय में चीनी आधी, फिर ज़ीरो। मीठे का मन हो तो फल या नट्स। पैकेट पर शुगर पढ़ो।",
+"m": "chai"
+},
+{
+"show": "Gud, shahad bhi *cheeni* hi hain",
+"tts": "याद रखो, गुड़ और शहद भी चीनी ही हैं। थोड़ा ठीक है, बहुत नहीं।",
+"m": "drop",
+"p": {
+"color": "#c98a2b"
+},
+"fx": "warn"
+},
+{
+"show": "Ayurveda: *dalchini, elaichi* ka swaad",
+"tts": "आयुर्वेद में दालचीनी और इलायची बिना चीनी के भी स्वाद देते हैं।",
+"m": "herb",
+"p": {
+"herb": "roots",
+"color": "#8b5a2b"
+},
+"tag": "AYURVEDA"
+},
+{
+"show": "Diabetes ki dawai? *Doctor* se poocho",
+"tts": "डायबिटीज़ की दवाई लेते हो, तो खाने में बड़ा बदलाव डॉक्टर से पूछ कर करो।",
+"m": "pill",
+"fx": "check"
+},
+{
+"type": "comments",
+"show": "Tum *7 din* cheeni chhod sakte ho?",
+"lines": [
+"Challenge accepted 💪",
+"Chai bina? Mushkil 😅",
+"Pehle se chhodi hai!"
+],
+"tts": "क्या तुम सात दिन चीनी छोड़ सकते हो? कमेंट करो।",
+"m": "sugar"
+},
+{
+"type": "follow",
+"show": "Aisi aur *sach wali* health tips",
+"tts": "ऐसी और हेल्थ टिप्स के लिए लियोवेदा को फॉलो करो।"
+}
+]
+}

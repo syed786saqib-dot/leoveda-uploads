@@ -11,7 +11,7 @@ Posts to YouTube Shorts + Instagram Reels (@leoveda_official only).
 - [x] Day 73: Aankhon Ke Neeche Kaale Ghere Kyun?
 - [x] Day 75: Baar Baar Sardi-Zukaam: Immunity Kamzor Ke 5 Signs
 - [x] Day 77: Zyada Namak Ke 5 Chhupe Nuksaan
-- [ ] Ek Hafte Cheeni Chhodo Toh Body Mein Kya Hota Hai
+- [x] Day 79: Ek Hafte Cheeni Chhodo Toh Body Mein Kya Hota Hai
 - [ ] Gardan Aur Kandhe Ka Dard: Office Walo Ke Liye Fix
 - [ ] Pet Phoolna (Bloating) Kyun Hota Hai?
 - [ ] Subah Ki Dhoop Ke 5 Fayde
